@@ -1,0 +1,11 @@
+[
+  {
+    "Type": "UserDefinedStruct",
+    "Name": "Struct_MANG_Emote_Data",
+    "Class": "UScriptClass'UserDefinedStruct'",
+    "Properties": {
+      "Guid": "B7B78922-4AE21A14-F3085684-38437CD4"
+    },
+    "StructFlags": 1572864
+  }
+]

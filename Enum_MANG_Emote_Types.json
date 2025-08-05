@@ -1,0 +1,92 @@
+[
+  {
+    "Type": "UserDefinedEnum",
+    "Name": "Enum_MANG_Emote_Types",
+    "Class": "UScriptClass'UserDefinedEnum'",
+    "Properties": {
+      "DisplayNameMap": [
+        {
+          "Key": "NewEnumerator0",
+          "Value": {
+            "CultureInvariantString": "N/A"
+          }
+        },
+        {
+          "Key": "NewEnumerator1",
+          "Value": {
+            "CultureInvariantString": "Flippin Sexy"
+          }
+        },
+        {
+          "Key": "NewEnumerator2",
+          "Value": {
+            "CultureInvariantString": "Make It Rain"
+          }
+        },
+        {
+          "Key": "NewEnumerator3",
+          "Value": {
+            "CultureInvariantString": "Default Dance Moves"
+          }
+        },
+        {
+          "Key": "NewEnumerator4",
+          "Value": {
+            "CultureInvariantString": "Cry"
+          }
+        },
+        {
+          "Key": "NewEnumerator5",
+          "Value": {
+            "CultureInvariantString": "Need To Go"
+          }
+        },
+        {
+          "Key": "NewEnumerator6",
+          "Value": {
+            "CultureInvariantString": "Microwave"
+          }
+        },
+        {
+          "Key": "NewEnumerator7",
+          "Value": {
+            "CultureInvariantString": "Statue Pose"
+          }
+        },
+        {
+          "Key": "NewEnumerator8",
+          "Value": {
+            "CultureInvariantString": "Conga"
+          }
+        },
+        {
+          "Key": "NewEnumerator9",
+          "Value": {
+            "CultureInvariantString": "Taco Time"
+          }
+        },
+        {
+          "Key": "NewEnumerator10",
+          "Value": {
+            "CultureInvariantString": "Texting"
+          }
+        }
+      ]
+    },
+    "Names": {
+      "Enum_MANG_Emote_Types::NewEnumerator0": 0,
+      "Enum_MANG_Emote_Types::NewEnumerator4": 1,
+      "Enum_MANG_Emote_Types::NewEnumerator1": 2,
+      "Enum_MANG_Emote_Types::NewEnumerator2": 3,
+      "Enum_MANG_Emote_Types::NewEnumerator3": 4,
+      "Enum_MANG_Emote_Types::NewEnumerator5": 5,
+      "Enum_MANG_Emote_Types::NewEnumerator6": 6,
+      "Enum_MANG_Emote_Types::NewEnumerator7": 7,
+      "Enum_MANG_Emote_Types::NewEnumerator8": 8,
+      "Enum_MANG_Emote_Types::NewEnumerator9": 9,
+      "Enum_MANG_Emote_Types::NewEnumerator10": 10,
+      "Enum_MANG_Emote_Types::Enum_MANG_Emote_MAX": 11
+    },
+    "CppForm": "Namespaced"
+  }
+]

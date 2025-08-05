@@ -1,0 +1,486 @@
+[
+  {
+    "Type": "Function",
+    "Name": "ExecuteUbergraph_BP_MangPlayerController_Parent",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "OnAlertLevelChanged",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'Function'",
+    "SuperStruct": {
+      "ObjectName": "Function'FortAthenaAIBotController:OnAlertLevelChanged'",
+      "ObjectPath": "/Script/FortniteGame"
+    },
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "BndEvt__FortAthenaNpcPatrolling_K2Node_ComponentBoundEvent_1_PatrollingComponentOnStopPatrolling__DelegateSignature",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "BndEvt__FortAthenaNpcPatrolling_K2Node_ComponentBoundEvent_0_PatrollingComponentOnStartPatrolling__DelegateSignature",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Super": {
+      "ObjectName": "BlueprintGeneratedClass'BP_PhoebeController_NonParticipant_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.0"
+    },
+    "Properties": {
+      "DynamicBindingObjects": [
+        {
+          "ObjectName": "ComponentDelegateBinding'BP_MangPlayerController_Parent_C:ComponentDelegateBinding_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.11"
+        }
+      ],
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'BP_MangPlayerController_Parent_C:SimpleConstructionScript_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.23"
+      },
+      "InheritableComponentHandler": {
+        "ObjectName": "InheritableComponentHandler'BP_MangPlayerController_Parent_C:InheritableComponentHandler'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.17"
+      },
+      "UberGraphFunction": {
+        "ObjectName": "Function'BP_MangPlayerController_Parent_C:ExecuteUbergraph_BP_MangPlayerController_Parent'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.0"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "BlueprintGeneratedClass'BP_PhoebeController_NonParticipant_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.0"
+    },
+    "Children": [
+      {
+        "ObjectName": "Function'BP_MangPlayerController_Parent_C:BndEvt__FortAthenaNpcPatrolling_K2Node_ComponentBoundEvent_0_PatrollingComponentOnStartPatrolling__DelegateSignature'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.3"
+      },
+      {
+        "ObjectName": "Function'BP_MangPlayerController_Parent_C:BndEvt__FortAthenaNpcPatrolling_K2Node_ComponentBoundEvent_1_PatrollingComponentOnStopPatrolling__DelegateSignature'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.2"
+      },
+      {
+        "ObjectName": "Function'BP_MangPlayerController_Parent_C:OnAlertLevelChanged'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.1"
+      },
+      {
+        "ObjectName": "Function'BP_MangPlayerController_Parent_C:ExecuteUbergraph_BP_MangPlayerController_Parent'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.0"
+      }
+    ],
+    "FuncMap": {
+      "/Game/Athena/AI/Galileo/Skillsets/AI_skill_galileo_npc_evasiveManeuvers_12582911": null
+    }
+  },
+  {
+    "Type": "BP_MangPlayerController_Parent_C",
+    "Name": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.BP_MangPlayerController_Parent_C'",
+    "Template": {
+      "ObjectName": "BP_PhoebeController_NonParticipant_C'Default__BP_PhoebeController_NonParticipant_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.1"
+    },
+    "Properties": {
+      "UberGraphFrame": {},
+      "GE_PatrolSpeedHandle": {
+        "Handle": -1,
+        "bPassedFiltersAndWasExecuted": false
+      },
+      "SavedRotationRate": {
+        "Pitch": 0.0,
+        "Yaw": 0.0,
+        "Roll": 0.0
+      },
+      "PatrollingRotationRate": {
+        "Pitch": 0.0,
+        "Yaw": 150.0,
+        "Roll": 0.0
+      },
+      "GE_PatrolTag": {
+        "ObjectName": "BlueprintGeneratedClass'GE_MangPatrolTag_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Abilities/GE_MangPatrolTag.0"
+      },
+      "BehaviorTree": {
+        "ObjectName": "BehaviorTree'BT_MANG2'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BehaviorTree/BT_MANG2.0"
+      },
+      "BotSkillSetClasses": [
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_MANG_NPC_Aiming_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Skillsets/AI_skill_MANG_NPC_Aiming.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_MANG_bot_attacking_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Skillsets/AI_skill_MANG_bot_attacking.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_building_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_building.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_emote_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_emote.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_galileo_npc_evasiveManeuvers_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Galileo/Skillsets/AI_skill_galileo_npc_evasiveManeuvers.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_harvest_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_harvest.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_healing_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_healing.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_inventory_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_inventory.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_looting_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_looting.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_Skill_MANG_NPC_Movement_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Skillsets/AI_Skill_MANG_NPC_Movement.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_Skill_MANG_NPC_Perception_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Skillsets/AI_Skill_MANG_NPC_Perception.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_galileo_npc_playstyle_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Galileo/Skillsets/AI_skill_galileo_npc_playstyle.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_rangeAttack_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_rangeAttack.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_revive_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_revive.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_MANG_NPC_Unstuck_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Skillsets/AI_skill_MANG_NPC_Unstuck.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_Skill_MANG_NPC_PropagateAwareness_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Skillsets/AI_Skill_MANG_NPC_PropagateAwareness.0"
+        },
+        {
+          "ObjectName": "BlueprintGeneratedClass'AI_skill_phoebe_bot_DBNO_C'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/Skillsets/AI_skill_phoebe_bot_DBNO.0"
+        }
+      ],
+      "StartupInventory": {
+        "ObjectName": "FortAthenaAIBotInventoryItems'Default__BP_MangPlayerController_Parent_C:FortAthenaAIBotInventoryItems_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.12"
+      },
+      "MarkerComponent": {
+        "ObjectName": "AthenaMarkerComponent'Default__BP_MangPlayerController_Parent_C:MarkerComponent'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.10"
+      },
+      "BotIDSuffix": "HND",
+      "FortControllerComponent_Telemetry": {
+        "ObjectName": "FortControllerComponent_Telemetry'Default__BP_MangPlayerController_Parent_C:TelemetryComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.16"
+      },
+      "PathFollowingComponent": {
+        "ObjectName": "FortAthenaAIBotPathFollowingComponent'Default__BP_MangPlayerController_Parent_C:PathFollowingComponent'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.13"
+      },
+      "ActionsComp": {
+        "ObjectName": "PawnActionsComponent'Default__BP_MangPlayerController_Parent_C:ActionsComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.18"
+      },
+      "DefaultNavigationFilterClass": {
+        "ObjectName": "BlueprintGeneratedClass'NavFilter_Phoebe_AvoidNonPlayerBuiltSmashable_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/NavFilter/NavFilter_Phoebe_AvoidNonPlayerBuiltSmashable.0"
+      },
+      "TransformComponent": {
+        "ObjectName": "SceneComponent'Default__BP_MangPlayerController_Parent_C:TransformComponent0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.20"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Default__BP_MangPlayerController_Parent_C:TransformComponent0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.20"
+      }
+    }
+  },
+  {
+    "Type": "AIPerceptionComponent",
+    "Name": "AIPerception_GEN_VARIABLE",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'AIPerceptionComponent'",
+    "Template": {
+      "ObjectName": "AIPerceptionComponent'BP_PhoebeController_NonParticipant_C:AIPerception_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.2"
+    },
+    "Properties": {
+      "SensesConfig": [
+        {
+          "ObjectName": "AISenseConfig_Sight'BP_MangPlayerController_Parent_C:AIPerception_GEN_VARIABLE.AISenseConfig_Sight_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.9"
+        },
+        {
+          "ObjectName": "AISenseConfig_Damage'BP_MangPlayerController_Parent_C:AIPerception_GEN_VARIABLE.AISenseConfig_Damage_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.7"
+        },
+        {
+          "ObjectName": "AISenseConfig_Hearing'BP_MangPlayerController_Parent_C:AIPerception_GEN_VARIABLE.AISenseConfig_Hearing_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.8"
+        },
+        null
+      ]
+    }
+  },
+  {
+    "Type": "AISenseConfig_Damage",
+    "Name": "AISenseConfig_Damage_0",
+    "Outer": "AIPerception_GEN_VARIABLE",
+    "Class": "UScriptClass'AISenseConfig_Damage'",
+    "Template": {
+      "ObjectName": "AISenseConfig_Damage'BP_PhoebeController_NonParticipant_C:AIPerception_GEN_VARIABLE.AISenseConfig_Damage_0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.3"
+    }
+  },
+  {
+    "Type": "AISenseConfig_Hearing",
+    "Name": "AISenseConfig_Hearing_0",
+    "Outer": "AIPerception_GEN_VARIABLE",
+    "Class": "UScriptClass'AISenseConfig_Hearing'",
+    "Template": {
+      "ObjectName": "AISenseConfig_Hearing'BP_PhoebeController_NonParticipant_C:AIPerception_GEN_VARIABLE.AISenseConfig_Hearing_0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.4"
+    }
+  },
+  {
+    "Type": "AISenseConfig_Sight",
+    "Name": "AISenseConfig_Sight_0",
+    "Outer": "AIPerception_GEN_VARIABLE",
+    "Class": "UScriptClass'AISenseConfig_Sight'",
+    "Template": {
+      "ObjectName": "AISenseConfig_Sight'BP_PhoebeController_NonParticipant_C:AIPerception_GEN_VARIABLE.AISenseConfig_Sight_0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.5"
+    }
+  },
+  {
+    "Type": "AthenaMarkerComponent",
+    "Name": "MarkerComponent",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'AthenaMarkerComponent'",
+    "Template": {
+      "ObjectName": "AthenaMarkerComponent'Default__BP_PhoebeController_NonParticipant_C:MarkerComponent'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.6"
+    },
+    "Properties": {
+      "MarkerStream": {
+        "OwningComponent": {
+          "ObjectName": "AthenaMarkerComponent'Default__BP_MangPlayerController_Parent_C:MarkerComponent'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.10"
+        }
+      }
+    }
+  },
+  {
+    "Type": "ComponentDelegateBinding",
+    "Name": "ComponentDelegateBinding_0",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'ComponentDelegateBinding'",
+    "Properties": {
+      "ComponentDelegateBindings": [
+        {
+          "ComponentPropertyName": "FortAthenaNpcPatrolling",
+          "DelegatePropertyName": "OnStartPatrollingEvent",
+          "FunctionNameToBind": "BndEvt__FortAthenaNpcPatrolling_K2Node_ComponentBoundEvent_0_PatrollingComponentOnStartPatrolling__DelegateSignature"
+        },
+        {
+          "ComponentPropertyName": "FortAthenaNpcPatrolling",
+          "DelegatePropertyName": "OnStopPatrollingEvent",
+          "FunctionNameToBind": "BndEvt__FortAthenaNpcPatrolling_K2Node_ComponentBoundEvent_1_PatrollingComponentOnStopPatrolling__DelegateSignature"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "FortAthenaAIBotInventoryItems",
+    "Name": "FortAthenaAIBotInventoryItems_0",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'FortAthenaAIBotInventoryItems'",
+    "Template": {
+      "ObjectName": "FortAthenaAIBotInventoryItems'Default__BP_PhoebeController_NonParticipant_C:FortAthenaAIBotInventoryItems_0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.7"
+    }
+  },
+  {
+    "Type": "FortAthenaAIBotPathFollowingComponent",
+    "Name": "PathFollowingComponent",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'FortAthenaAIBotPathFollowingComponent'",
+    "Template": {
+      "ObjectName": "FortAthenaAIBotPathFollowingComponent'Default__BP_PhoebeController_NonParticipant_C:PathFollowingComponent'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.8"
+    }
+  },
+  {
+    "Type": "FortAthenaNpcPatrollingComponent",
+    "Name": "FortAthenaNpcPatrolling_GEN_VARIABLE",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'FortAthenaNpcPatrollingComponent'"
+  },
+  {
+    "Type": "FortControllerComponent_Aircraft",
+    "Name": "AircraftComponent",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'FortControllerComponent_Aircraft'",
+    "Template": {
+      "ObjectName": "FortControllerComponent_Aircraft'Default__BP_PhoebeController_NonParticipant_C:AircraftComponent'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.9"
+    }
+  },
+  {
+    "Type": "FortControllerComponent_Telemetry",
+    "Name": "TelemetryComp",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'FortControllerComponent_Telemetry'",
+    "Template": {
+      "ObjectName": "FortControllerComponent_Telemetry'Default__BP_PhoebeController_NonParticipant_C:TelemetryComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.10"
+    }
+  },
+  {
+    "Type": "InheritableComponentHandler",
+    "Name": "InheritableComponentHandler",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'InheritableComponentHandler'",
+    "Properties": {
+      "Records": [
+        {
+          "ComponentClass": {
+            "ObjectName": "Class'AIPerceptionComponent'",
+            "ObjectPath": "/Script/AIModule"
+          },
+          "ComponentTemplate": {
+            "ObjectName": "AIPerceptionComponent'BP_MangPlayerController_Parent_C:AIPerception_GEN_VARIABLE'",
+            "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.6"
+          },
+          "ComponentKey": {
+            "OwnerClass": {
+              "ObjectName": "BlueprintGeneratedClass'BP_PhoebePlayerController_C'",
+              "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/BP_PhoebePlayerController.0"
+            },
+            "SCSVariableName": "AIPerception",
+            "AssociatedGuid": "2BAEAF75-4844DDED-ECCD609B-32FA0680"
+          },
+          "CookedComponentInstancingData": {
+            "ChangedPropertyList": [],
+            "bHasValidCookedData": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "Type": "PawnActionsComponent",
+    "Name": "ActionsComp",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'PawnActionsComponent'",
+    "Template": {
+      "ObjectName": "PawnActionsComponent'Default__BP_PhoebeController_NonParticipant_C:ActionsComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.12"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot_GEN_VARIABLE",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'SceneComponent'"
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "TransformComponent0",
+    "Outer": "Default__BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__BP_PhoebeController_NonParticipant_C:TransformComponent0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/GenericNPC/BP_PhoebeController_NonParticipant.14"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_0",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "SceneComponent'BP_MangPlayerController_Parent_C:DefaultSceneRoot_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.19"
+      },
+      "VariableGuid": "E921BAD1-47EB74EF-8B319586-7D6D7878",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_1",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'FortAthenaNpcPatrollingComponent'",
+        "ObjectPath": "/Script/FortniteGame"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "FortAthenaNpcPatrollingComponent'BP_MangPlayerController_Parent_C:FortAthenaNpcPatrolling_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.14"
+      },
+      "VariableGuid": "66E29083-4006F59E-4D9C74B1-00B0E5B4",
+      "InternalVariableName": "FortAthenaNpcPatrolling"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_0",
+    "Outer": "BP_MangPlayerController_Parent_C",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Properties": {
+      "RootNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MangPlayerController_Parent_C:SimpleConstructionScript_0.SCS_Node_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.22"
+        }
+      ],
+      "AllNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MangPlayerController_Parent_C:SimpleConstructionScript_0.SCS_Node_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.22"
+        }
+      ],
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'BP_MangPlayerController_Parent_C:SimpleConstructionScript_0.SCS_Node_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Parent.21"
+      }
+    }
+  }
+]

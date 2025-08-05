@@ -1,0 +1,4155 @@
+[
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote10",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote10.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.148"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote11",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote11.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.149"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote12_4",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote12_4.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.150"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote13_7",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote13_7.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.151"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote14",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote14.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.152"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote15",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote15.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.153"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote16_12",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote16_12.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.154"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote17",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote17.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.155"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote18",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote18.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.156"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote19",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote19.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.157"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote2",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote2.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.158"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote20_18",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote20_18.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.159"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote21",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote21.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.160"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote22_22",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote22_22.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.161"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote23_25",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote23_25.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.162"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote24",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote24.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.163"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote25",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote25.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.164"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote26",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote26.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.165"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote27_31",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote27_31.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.166"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote28",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote28.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.167"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote3",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote3.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.168"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote4_9",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote4_9.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.169"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote5_12",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote5_12.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.170"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote6_15",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote6_15.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.171"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote7_18",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote7_18.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.172"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote8_21",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote8_21.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.173"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote9_24",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote9_24.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.174"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "ArrowComponent",
+    "Name": "DirectionArrow",
+    "Outer": "LGB_MANG_Emote_2",
+    "Class": "UScriptClass'ArrowComponent'",
+    "Template": {
+      "ObjectName": "ArrowComponent'LGB_MANG_Emote_C:DirectionArrow_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.8"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote_2.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.175"
+      },
+      "bVisible": false,
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "bVisible",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Athena_FactionSelection_AlterEgo_C",
+    "Name": "Athena_FactionSelection_AlterEgo",
+    "Outer": "BP_MANG_Spawner_POI_HMW",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/Items/Factions/Athena_FactionSelection_AlterEgo.Athena_FactionSelection_AlterEgo_C'",
+    "Template": {
+      "ObjectName": "Athena_FactionSelection_AlterEgo_C'BP_MANG_Spawner_C:Athena_FactionSelection_AlterEgo_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.34"
+    },
+    "Properties": {
+      "POILocation": "Enum_Athena_S12POI_Wars::NewEnumerator15",
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "AudioComponent",
+    "Name": "MusicAttenuationPreview",
+    "Outer": "BP_MANG_Spawner_POI_HMW",
+    "Class": "UScriptClass'AudioComponent'",
+    "Template": {
+      "ObjectName": "AudioComponent'BP_MANG_Spawner_C:MusicAttenuationPreview_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.35"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.DefaultSceneRoot'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.106"
+      },
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "BoxComponent",
+    "Name": "BoxComponent0",
+    "Outer": "LevelBounds_0",
+    "Class": "UScriptClass'BoxComponent'",
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'FortMetaNavArea_Obstacles'",
+        "ObjectPath": "/Script/FortniteGame"
+      },
+      "BodyInstance": {
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeLocation": {
+        "X": -68976.0,
+        "Y": 79948.0,
+        "Z": 5922.0
+      },
+      "RelativeScale3D": {
+        "X": 4384.0,
+        "Y": 4888.0,
+        "Z": 1540.0
+      }
+    }
+  },
+  {
+    "Type": "BP_MANG_Spawner_C",
+    "Name": "BP_MANG_Spawner_POI_HMW",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.BP_MANG_Spawner_C'",
+    "Template": {
+      "ObjectName": "BP_MANG_Spawner_C'Default__BP_MANG_Spawner_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.33"
+    },
+    "Properties": {
+      "MusicAttenuationPreview": {
+        "ObjectName": "AudioComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.MusicAttenuationPreview'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.29"
+      },
+      "Athena_FactionSelection_AlterEgo": {
+        "ObjectName": "Athena_FactionSelection_AlterEgo_C'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.Athena_FactionSelection_AlterEgo'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.28"
+      },
+      "StaticMeshTrigger": {
+        "ObjectName": "StaticMeshComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.StaticMeshTrigger'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.176"
+      },
+      "TextRender": null,
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.DefaultSceneRoot'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.106"
+      },
+      "SpawnGroupBuckets": [
+        {
+          "DevNotes_27_32771C6541F9A6FA32734EA4B7A7B0C3": "",
+          "HighPrioritySpawnBucket_19_7806ADCF49F0DED27154D6841B555B51": false,
+          "PatrolsandBotData_21_9C74BF3B4A23888319384AA385005675": [
+            {
+              "DevNotes_12_60790F8B4C1CEA89AAFCB08E0BFBB70D": "Indoors",
+              "PatrolRoute_19_4FDE22694C280B652FC6A992C7FEE65B": {
+                "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath_1'",
+                "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.37"
+              },
+              "HenchmanType_15_52DA80324EA95D9936CCD5AE4C93A298": "Enum_MANG_Types::NewEnumerator12",
+              "CameraID_22_FF719A1D4890236973D31782EB0CD6ED": "Enum_MANG_Security_ID::NewEnumerator0",
+              "DistanceOptimizationsEnabled_24_C0CE304C42F0D1EE2E7689AF1873AF87": true
+            },
+            {
+              "DevNotes_12_60790F8B4C1CEA89AAFCB08E0BFBB70D": "dumpster",
+              "PatrolRoute_19_4FDE22694C280B652FC6A992C7FEE65B": {
+                "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath86'",
+                "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.36"
+              },
+              "HenchmanType_15_52DA80324EA95D9936CCD5AE4C93A298": "Enum_MANG_Types::NewEnumerator12",
+              "CameraID_22_FF719A1D4890236973D31782EB0CD6ED": "Enum_MANG_Security_ID::NewEnumerator0",
+              "DistanceOptimizationsEnabled_24_C0CE304C42F0D1EE2E7689AF1873AF87": false
+            },
+            {
+              "DevNotes_12_60790F8B4C1CEA89AAFCB08E0BFBB70D": "truck loop",
+              "PatrolRoute_19_4FDE22694C280B652FC6A992C7FEE65B": {
+                "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath85'",
+                "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.35"
+              },
+              "HenchmanType_15_52DA80324EA95D9936CCD5AE4C93A298": "Enum_MANG_Types::NewEnumerator12",
+              "CameraID_22_FF719A1D4890236973D31782EB0CD6ED": "Enum_MANG_Security_ID::NewEnumerator0",
+              "DistanceOptimizationsEnabled_24_C0CE304C42F0D1EE2E7689AF1873AF87": false
+            },
+            {
+              "DevNotes_12_60790F8B4C1CEA89AAFCB08E0BFBB70D": "stair",
+              "PatrolRoute_19_4FDE22694C280B652FC6A992C7FEE65B": {
+                "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath84'",
+                "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.34"
+              },
+              "HenchmanType_15_52DA80324EA95D9936CCD5AE4C93A298": "Enum_MANG_Types::NewEnumerator12",
+              "CameraID_22_FF719A1D4890236973D31782EB0CD6ED": "Enum_MANG_Security_ID::NewEnumerator0",
+              "DistanceOptimizationsEnabled_24_C0CE304C42F0D1EE2E7689AF1873AF87": false
+            },
+            {
+              "DevNotes_12_60790F8B4C1CEA89AAFCB08E0BFBB70D": "truck to under stair",
+              "PatrolRoute_19_4FDE22694C280B652FC6A992C7FEE65B": {
+                "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath83'",
+                "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.33"
+              },
+              "HenchmanType_15_52DA80324EA95D9936CCD5AE4C93A298": "Enum_MANG_Types::NewEnumerator12",
+              "CameraID_22_FF719A1D4890236973D31782EB0CD6ED": "Enum_MANG_Security_ID::NewEnumerator0",
+              "DistanceOptimizationsEnabled_24_C0CE304C42F0D1EE2E7689AF1873AF87": false
+            },
+            {
+              "DevNotes_12_60790F8B4C1CEA89AAFCB08E0BFBB70D": "building front",
+              "PatrolRoute_19_4FDE22694C280B652FC6A992C7FEE65B": {
+                "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath82_1'",
+                "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.32"
+              },
+              "HenchmanType_15_52DA80324EA95D9936CCD5AE4C93A298": "Enum_MANG_Types::NewEnumerator12",
+              "CameraID_22_FF719A1D4890236973D31782EB0CD6ED": "Enum_MANG_Security_ID::NewEnumerator0",
+              "DistanceOptimizationsEnabled_24_C0CE304C42F0D1EE2E7689AF1873AF87": false
+            }
+          ]
+        }
+      ],
+      "DebugDisableMusic": true,
+      "CheckCalendarEvent": true,
+      "CalendarEventName": "DPY01",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.DefaultSceneRoot'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.106"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.DefaultSceneRoot'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.106"
+        },
+        null,
+        {
+          "ObjectName": "StaticMeshComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.StaticMeshTrigger'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.176"
+        },
+        {
+          "ObjectName": "AudioComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.MusicAttenuationPreview'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.29"
+        },
+        {
+          "ObjectName": "Athena_FactionSelection_AlterEgo_C'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.Athena_FactionSelection_AlterEgo'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.28"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPath",
+    "Name": "FortAthenaPatrolPath82_1",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPath'",
+    "Properties": {
+      "LeashWidth": 2000.0,
+      "LeashHeight": 500.0,
+      "PatrolPoints": [
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint73'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.42"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_4'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.62"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_8'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.71"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_12'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.45"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint101_15'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.38"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath82_1.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.107"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPath",
+    "Name": "FortAthenaPatrolPath83",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPath'",
+    "Properties": {
+      "LeashWidth": 2000.0,
+      "LeashHeight": 500.0,
+      "PatrolPoints": [
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint103'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.39"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_20'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.50"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_24'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.53"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_26'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.54"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_30'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.57"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath83.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.108"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPath",
+    "Name": "FortAthenaPatrolPath84",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPath'",
+    "Properties": {
+      "LeashWidth": 2000.0,
+      "LeashHeight": 500.0,
+      "PatrolPoints": [
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_28'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.55"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_26'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.54"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_24'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.53"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_32'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.58"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_34'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.59"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_36'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.60"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath84.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.109"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPath",
+    "Name": "FortAthenaPatrolPath85",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPath'",
+    "Properties": {
+      "Mode": "EPatrollingMode::Loop",
+      "LeashWidth": 2000.0,
+      "LeashHeight": 500.0,
+      "PatrolPoints": [
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint105'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.40"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_26'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.54"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_24'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.53"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint101_15'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.38"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_39'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.61"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_41'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.63"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_43'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.64"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_46'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.65"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_48'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.66"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath85.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.110"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPath",
+    "Name": "FortAthenaPatrolPath86",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPath'",
+    "Properties": {
+      "LeashWidth": 2000.0,
+      "LeashHeight": 500.0,
+      "PatrolPoints": [
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint107'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.41"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_51'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.68"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_53'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.69"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_48'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.66"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint105'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.40"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_28'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.55"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath86.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.111"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPath",
+    "Name": "FortAthenaPatrolPath_1",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPath'",
+    "Properties": {
+      "LeashWidth": 2000.0,
+      "LeashHeight": 500.0,
+      "PatrolPoints": [
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_11'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.44"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_13'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.46"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_15'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.47"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_17'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.48"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_19'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.49"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.43"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_23'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.52"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_3'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.56"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_5'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.67"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_21'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.51"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_7'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.70"
+        },
+        {
+          "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_9'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.72"
+        }
+      ],
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath_1.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.112"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint101_15",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote12_4'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.78"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint101_15.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.113"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint103",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote15'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.81"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint103.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.114"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint105",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote21'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.88"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint105.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.115"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint107",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote26'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.93"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint107.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.116"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint73",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote11'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.77"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint73.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.117"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_1",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote3'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.96"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_1.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.118"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_11",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote8_21'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.101"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_11.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.119"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_12",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote13_7'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.79"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_12.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.120"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_13",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote9_24'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.102"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_13.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.121"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_15",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote10'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.76"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_15.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.122"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_17",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote2'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.86"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_17.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.123"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_19",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_19.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.124"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_20",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_20.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.125"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_21",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote6_15'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.99"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_21.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.126"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_23",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_23.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.127"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_24",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote18'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.84"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_24.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.128"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_26",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_26.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.129"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_28",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote17'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.83"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_28.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.130"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_3",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote7_18'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.100"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_3.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.131"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_30",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote16_12'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.82"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_30.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.132"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_32",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_32.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.133"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_34",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote20_18'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.87"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_34.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.134"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_36",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote19'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.85"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_36.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.135"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_39",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_39.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.136"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_4",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_4.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.137"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_41",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote22_22'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.89"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_41.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.138"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_43",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote24'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.91"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_43.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.139"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_46",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote25'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.92"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_46.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.140"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_48",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote23_25'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.90"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_48.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.141"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_5",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote_2'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.103"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_5.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.142"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_51",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote27_31'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.94"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_51.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.143"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_53",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote28'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.95"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_53.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.144"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_7",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote5_12'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.98"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_7.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.145"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_8",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote14'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.80"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_8.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.146"
+      }
+    }
+  },
+  {
+    "Type": "FortAthenaPatrolPoint",
+    "Name": "FortAthenaPatrolPoint_9",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortAthenaPatrolPoint'",
+    "Properties": {
+      "LocalGameplayBehavior": {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote4_9'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.97"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_9.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.147"
+      }
+    }
+  },
+  {
+    "Type": "FortWorldSettings",
+    "Name": "FortWorldSettings",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortWorldSettings'",
+    "Properties": {
+      "MinCullObjectSize": 64.0,
+      "MinCullDistance": 2800.0,
+      "MaxCullObjectSize": 1000.0,
+      "MaxCullDistance": 40000.0,
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'Apollo_POI_MANG_HMW:PersistentLevel.FortWorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.105"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Outer": "Apollo_POI_MANG_HMW",
+    "Class": "UScriptClass'Level'",
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'Apollo_POI_MANG_HMW:PersistentLevel.Model_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.104"
+      },
+      "LevelBuildDataId": "A604D851-42D7E8A5-AEE2D28F-6EAD0A26",
+      "WorldSettings": {
+        "ObjectName": "FortWorldSettings'Apollo_POI_MANG_HMW:PersistentLevel.FortWorldSettings'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.73"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "FortWorldSettings'Apollo_POI_MANG_HMW:PersistentLevel.FortWorldSettings'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.73"
+      },
+      null,
+      {
+        "ObjectName": "LevelBounds'Apollo_POI_MANG_HMW:PersistentLevel.LevelBounds_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.75"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath_1'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.37"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_1'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.43"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_3'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.56"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_5'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.67"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_7'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.70"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_9'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.72"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_11'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.44"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_13'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.46"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_15'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.47"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_17'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.48"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_19'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.49"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_21'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.51"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_23'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.52"
+      },
+      {
+        "ObjectName": "BP_MANG_Spawner_C'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.31"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath82_1'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.32"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint73'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.42"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_4'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.62"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_8'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.71"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_12'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.45"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint101_15'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.38"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath83'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.33"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint103'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.39"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_20'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.50"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_24'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.53"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_26'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.54"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_28'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.55"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_30'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.57"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath84'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.34"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_32'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.58"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_34'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.59"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_36'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.60"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint105'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.40"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath85'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.35"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_39'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.61"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_41'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.63"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_43'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.64"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_46'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.65"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_48'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.66"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint107'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.41"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPath'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPath86'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.36"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_51'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.68"
+      },
+      {
+        "ObjectName": "FortAthenaPatrolPoint'Apollo_POI_MANG_HMW:PersistentLevel.FortAthenaPatrolPoint_53'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.69"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote10'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.76"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote11'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.77"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote12_4'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.78"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote13_7'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.79"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote14'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.80"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote15'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.81"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote16_12'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.82"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote17'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.83"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote18'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.84"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote19'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.85"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote2'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.86"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote20_18'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.87"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote21'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.88"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote22_22'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.89"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote23_25'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.90"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote24'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.91"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote25'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.92"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote26'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.93"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote27_31'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.94"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote28'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.95"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote3'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.96"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote4_9'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.97"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote5_12'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.98"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote6_15'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.99"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote7_18'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.100"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote8_21'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.101"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote9_24'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.102"
+      },
+      {
+        "ObjectName": "LGB_MANG_Emote_C'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote_2'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.103"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/Maps/Frontend",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'Apollo_POI_MANG_HMW:PersistentLevel.Model_0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.104"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "LevelBounds",
+    "Name": "LevelBounds_0",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'LevelBounds'",
+    "Properties": {
+      "BoxComponent": {
+        "ObjectName": "BoxComponent'Apollo_POI_MANG_HMW:PersistentLevel.LevelBounds_0.BoxComponent0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.30"
+      },
+      "RootComponent": {
+        "ObjectName": "BoxComponent'Apollo_POI_MANG_HMW:PersistentLevel.LevelBounds_0.BoxComponent0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.30"
+      }
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote10",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote10.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.0"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote10.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.148"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote10.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.0"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote11",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote11.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.1"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote11.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.149"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote11.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.1"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote12_4",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote12_4.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.2"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote12_4.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.150"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote12_4.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.2"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote13_7",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote13_7.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.3"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote13_7.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.151"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote13_7.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.3"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote14",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote14.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.4"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote14.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.152"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote14.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.4"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote15",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote15.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.5"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote15.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.153"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote15.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.5"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote16_12",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote16_12.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.6"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote16_12.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.154"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote16_12.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.6"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote17",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote17.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.7"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote17.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.155"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote17.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.7"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote18",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote18.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.8"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote18.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.156"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote18.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.8"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote19",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote19.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.9"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote19.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.157"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote19.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.9"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote2",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote2.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.10"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote2.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.158"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote2.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.10"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote20_18",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote20_18.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.11"
+      },
+      "TextRender": null,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote20_18.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.159"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote20_18.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.11"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote21",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote21.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.12"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote21.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.160"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote21.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.12"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote22_22",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote22_22.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.13"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote22_22.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.161"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote22_22.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.13"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote23_25",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote23_25.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.14"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote23_25.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.162"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote23_25.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.14"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote24",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote24.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.15"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote24.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.163"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote24.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.15"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote25",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote25.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.16"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote25.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.164"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote25.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.16"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote26",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote26.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.17"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote26.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.165"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote26.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.17"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote27_31",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote27_31.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.18"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote27_31.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.166"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote27_31.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.18"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote28",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote28.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.19"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote28.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.167"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote28.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.19"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote3",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote3.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.20"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote3.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.168"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote3.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.20"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote4_9",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote4_9.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.21"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote4_9.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.169"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote4_9.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.21"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote5_12",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote5_12.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.22"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote5_12.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.170"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote5_12.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.22"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote6_15",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote6_15.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.23"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote6_15.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.171"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote6_15.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.23"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote7_18",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote7_18.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.24"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote7_18.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.172"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote7_18.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.24"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote8_21",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote8_21.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.25"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "ChanceToEmote": 1.0,
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote8_21.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.173"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote8_21.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.25"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote9_24",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote9_24.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.26"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote9_24.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.174"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote9_24.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.26"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "LGB_MANG_Emote_C",
+    "Name": "LGB_MANG_Emote_2",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.LGB_MANG_Emote_C'",
+    "Template": {
+      "ObjectName": "LGB_MANG_Emote_C'Default__LGB_MANG_Emote_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.7"
+    },
+    "Properties": {
+      "DirectionArrow": {
+        "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote_2.DirectionArrow'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.27"
+      },
+      "TextRender": null,
+      "EmoteType": "Enum_MANG_Emote_Types::NewEnumerator4",
+      "RootComponent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote_2.SceneComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.175"
+      },
+      "BlueprintCreatedComponents": [
+        null,
+        {
+          "ObjectName": "ArrowComponent'Apollo_POI_MANG_HMW:PersistentLevel.LGB_MANG_Emote_2.DirectionArrow'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.27"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'Model'",
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "E1C4D3C7-47F30933-3A0ED081-6CE5A37C",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Outer": "FortWorldSettings",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Properties": {
+      "bAutoSpawnMissingNavData": true,
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/FortniteGame.FortNavSystem",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Outer": "BP_MANG_Spawner_POI_HMW",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'BP_MANG_Spawner_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.38"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68996.0,
+        "Y": 80660.0,
+        "Z": 6152.0
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": -179.9999,
+        "Roll": 0.0
+      },
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript",
+      "UCSModifiedProperties": [
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeLocation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        },
+        {
+          "MemberParent": {
+            "ObjectName": "Class'SceneComponent'",
+            "ObjectPath": "/Script/Engine"
+          },
+          "MemberName": "RelativeRotation",
+          "MemberGuid": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPath82_1",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70912.0,
+        "Y": 81376.0,
+        "Z": 5684.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPath83",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70532.0,
+        "Y": 79440.0,
+        "Z": 5684.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPath84",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68708.0,
+        "Y": 79440.0,
+        "Z": 5684.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPath85",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68708.0,
+        "Y": 78524.0,
+        "Z": 5684.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPath86",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67696.0,
+        "Y": 81540.0,
+        "Z": 5672.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPath_1",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69728.0,
+        "Y": 81376.0,
+        "Z": 5684.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint101_15",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70264.0,
+        "Y": 79356.0,
+        "Z": 5436.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint103",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70468.0,
+        "Y": 79468.0,
+        "Z": 5432.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint105",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68496.0,
+        "Y": 78756.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint107",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67484.0,
+        "Y": 81772.0,
+        "Z": 5416.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint73",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70848.0,
+        "Y": 81404.0,
+        "Z": 5432.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_1",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69644.0,
+        "Y": 80188.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_11",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69604.0,
+        "Y": 81384.0,
+        "Z": 5432.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_12",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70264.0,
+        "Y": 80624.0,
+        "Z": 5436.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_13",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68864.0,
+        "Y": 81372.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_15",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68744.0,
+        "Y": 80904.0,
+        "Z": 5424.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_17",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69012.0,
+        "Y": 80532.0,
+        "Z": 5416.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_19",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69444.0,
+        "Y": 80448.0,
+        "Z": 5412.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_20",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69844.0,
+        "Y": 79432.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_21",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68620.0,
+        "Y": 80564.0,
+        "Z": 5420.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_23",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69340.0,
+        "Y": 79944.0,
+        "Z": 5412.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_24",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69480.0,
+        "Y": 79208.0,
+        "Z": 5420.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_26",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68880.0,
+        "Y": 79232.0,
+        "Z": 5420.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_28",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68696.0,
+        "Y": 79448.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_3",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68820.0,
+        "Y": 79856.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_30",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68052.0,
+        "Y": 79536.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_32",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69544.0,
+        "Y": 79480.0,
+        "Z": 5452.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_34",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68812.0,
+        "Y": 79500.0,
+        "Z": 5808.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_36",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68492.0,
+        "Y": 79496.0,
+        "Z": 5804.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_39",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69672.0,
+        "Y": 78912.0,
+        "Z": 5416.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_4",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70556.0,
+        "Y": 81400.0,
+        "Z": 5448.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_41",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69860.0,
+        "Y": 78576.0,
+        "Z": 5408.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_43",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69400.0,
+        "Y": 77760.0,
+        "Z": 5420.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_46",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68332.0,
+        "Y": 77932.0,
+        "Z": 5460.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_48",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67652.0,
+        "Y": 78900.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_5",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68664.0,
+        "Y": 80304.0,
+        "Z": 5432.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_51",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67244.0,
+        "Y": 80924.0,
+        "Z": 5432.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_53",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67380.0,
+        "Y": 79932.0,
+        "Z": 5424.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_7",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67980.0,
+        "Y": 80516.0,
+        "Z": 5428.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_8",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70236.0,
+        "Y": 81996.0,
+        "Z": 5448.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "FortAthenaPatrolPoint_9",
+    "Class": "UScriptClass'SceneComponent'",
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67980.0,
+        "Y": 81312.0,
+        "Z": 5816.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote10",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68748.0,
+        "Y": 80996.0,
+        "Z": 5572.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote11",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70876.0,
+        "Y": 81328.0,
+        "Z": 5552.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote12_4",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70232.0,
+        "Y": 79380.0,
+        "Z": 5576.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote13_7",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70256.0,
+        "Y": 80456.0,
+        "Z": 5496.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote14",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70256.0,
+        "Y": 82136.0,
+        "Z": 5496.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote15",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70496.0,
+        "Y": 79392.0,
+        "Z": 5552.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote16_12",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67936.0,
+        "Y": 79608.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote17",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68528.0,
+        "Y": 79496.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote18",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69404.0,
+        "Y": 79136.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote19",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68528.0,
+        "Y": 79496.0,
+        "Z": 5932.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote2",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69028.0,
+        "Y": 80536.0,
+        "Z": 5572.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote20_18",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68788.0,
+        "Y": 79524.0,
+        "Z": 5916.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote21",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68640.0,
+        "Y": 78580.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote22_22",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -70020.0,
+        "Y": 78540.0,
+        "Z": 5420.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote23_25",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67436.0,
+        "Y": 78960.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote24",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69440.0,
+        "Y": 77816.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote25",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68360.0,
+        "Y": 78020.0,
+        "Z": 5444.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote26",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67628.0,
+        "Y": 81596.0,
+        "Z": 5432.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote27_31",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67384.0,
+        "Y": 80976.0,
+        "Z": 5408.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote28",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -67528.0,
+        "Y": 80044.0,
+        "Z": 5408.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote3",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69616.0,
+        "Y": 80180.0,
+        "Z": 5572.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote4_9",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68172.0,
+        "Y": 81164.0,
+        "Z": 5892.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote5_12",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68016.0,
+        "Y": 80380.0,
+        "Z": 5448.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote6_15",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68568.0,
+        "Y": 80632.0,
+        "Z": 5452.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote7_18",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68884.0,
+        "Y": 79808.0,
+        "Z": 5484.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote8_21",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -69692.0,
+        "Y": 81328.0,
+        "Z": 5552.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote9_24",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68844.0,
+        "Y": 81480.0,
+        "Z": 5496.0
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "SceneComp",
+    "Outer": "LGB_MANG_Emote_2",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'Default__LGB_MANG_Emote_C:SceneComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/LocalGameplayBehaviorScripts/LGB_MANG_Emote.9"
+    },
+    "Properties": {
+      "RelativeLocation": {
+        "X": -68672.0,
+        "Y": 80292.0,
+        "Z": 5572.0
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshTrigger",
+    "Outer": "BP_MANG_Spawner_POI_HMW",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Template": {
+      "ObjectName": "StaticMeshComponent'BP_MANG_Spawner_C:StaticMeshTrigger_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.45"
+    },
+    "Properties": {
+      "OnComponentBeginOverlap": {
+        "InvocationList": [
+          {
+            "Object": {
+              "ObjectName": "BP_MANG_Spawner_C'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW'",
+              "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.31"
+            },
+            "FunctionName": "BndEvt__StaticMeshTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"
+          }
+        ]
+      },
+      "AttachParent": {
+        "ObjectName": "SceneComponent'Apollo_POI_MANG_HMW:PersistentLevel.BP_MANG_Spawner_POI_HMW.DefaultSceneRoot'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.106"
+      },
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "Apollo_POI_MANG_HMW",
+    "Class": "UScriptClass'World'",
+    "Properties": {
+      "DefaultPhysicsVolume": null
+    },
+    "PersistentLevel": {
+      "ObjectName": "Level'Apollo_POI_MANG_HMW:PersistentLevel'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Apollo_POI_MANG_HMW.74"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  }
+]

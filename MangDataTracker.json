@@ -1,0 +1,741 @@
+[
+  {
+    "Type": "Function",
+    "Name": "RegisterCameras",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Event",
+    "EventGraphCallOffset": 165
+  },
+  {
+    "Type": "Function",
+    "Name": "RegisterTurrets",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Event",
+    "EventGraphCallOffset": 165
+  },
+  {
+    "Type": "Function",
+    "Name": "OnTurretStateChanged",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final | FUNC_BlueprintAuthorityOnly | FUNC_NetReliable",
+    "EventGraphCallOffset": -8448
+  },
+  {
+    "Type": "Function",
+    "Name": "OnCameraStateChanged",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final | FUNC_BlueprintAuthorityOnly | FUNC_NetReliable",
+    "EventGraphCallOffset": -8448
+  },
+  {
+    "Type": "Function",
+    "Name": "Update States",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final | FUNC_BlueprintCosmetic | FUNC_Net | FUNC_NetReliable",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "GetSentryStateCounts",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Event",
+    "EventGraphCallOffset": 165
+  },
+  {
+    "Type": "Function",
+    "Name": "UpdateValueForEvent",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_RequiredAPI | FUNC_BlueprintAuthorityOnly",
+    "EventGraphCallOffset": 58
+  },
+  {
+    "Type": "Function",
+    "Name": "OnCameraDiedBP",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 59903
+  },
+  {
+    "Type": "Function",
+    "Name": "OnTurretDiedBP",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 59903
+  },
+  {
+    "Type": "Function",
+    "Name": "MangDataTracker_AutoGenFunc",
+    "Outer": "MangDataTracker_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final | FUNC_RequiredAPI | FUNC_BlueprintAuthorityOnly | FUNC_BlueprintCosmetic | FUNC_Net | FUNC_NetReliable | FUNC_Exec | FUNC_Event",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 134217728
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "MangDataTracker_C",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "SuperStruct": {
+      "ObjectName": "Class'FortMangDataTrackerComponent'",
+      "ObjectPath": "/Script/FortniteGame"
+    },
+    "Children": [
+      {
+        "ObjectName": "Function'MangDataTracker_C:MangDataTracker_AutoGenFunc'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.9"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:OnTurretDiedBP'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.8"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:OnCameraDiedBP'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.7"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:UpdateValueForEvent'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.6"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:GetSentryStateCounts'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.5"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:Update States'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.4"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:OnCameraStateChanged'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.3"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:OnTurretStateChanged'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.2"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:RegisterTurrets'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.1"
+      },
+      {
+        "ObjectName": "Function'MangDataTracker_C:RegisterCameras'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.0"
+      }
+    ],
+    "FuncMap": {
+      "/Game/Athena/AI/MANG/MangDataTracker_164": null
+    },
+    "ClassFlags": "CLASS_NoExport | CLASS_NotPlaceable | CLASS_ReplicationDataIsSetUp | CLASS_EditInlineNew | CLASS_CollapseCategories | CLASS_CustomConstructor"
+  },
+  {
+    "Type": "MangDataTracker_C",
+    "Name": "Default__MangDataTracker_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/MangDataTracker.MangDataTracker_C'",
+    "Properties": {
+      "NumMangBotsThreatenedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumBotsThreatened"
+      },
+      "MangBotsTargetedThreatenedEvent": {
+        "TagName": "GameplayDataTracker.Events.TargetedBotThreatened"
+      },
+      "NumMangBotsAlertedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumBotsAlerted"
+      },
+      "NumMangBotsDBNOEvent": {
+        "TagName": "GameplayDataTracker.Events.NumBotsDBNO"
+      },
+      "NumMangBotsUnawareEvent": {
+        "TagName": "GameplayDataTracker.Events.NumBotsUnaware"
+      },
+      "NumMangBossesThreatenedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumBossesThreatened"
+      },
+      "BossIdentifyingTag": {
+        "TagName": "Pawn.Athena.NPC.Mang.Boss"
+      },
+      "NumTurretsThreatenedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumTurretsThreatened"
+      },
+      "NumTurretsAlertedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumTurretsAlerted"
+      },
+      "NumTurretsUnawareEvent": {
+        "TagName": "GameplayDataTracker.Events.NumTurretsUnaware"
+      },
+      "NumCamerasThreatenedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumCamerasThreatened"
+      },
+      "NumCamerasAlertedEvent": {
+        "TagName": "GameplayDataTracker.Events.NumCamerasAlerted"
+      },
+      "NumCamerasUnawareEvent": {
+        "TagName": "GameplayDataTracker.Events.NumCamerasUnaware"
+      },
+      "UnawareNearDistance": {
+        "Value": 512.0
+      },
+      "UnawareFarDistance": {
+        "Value": 4096.0
+      },
+      "AlertNearDistance": {
+        "Value": 2048.0
+      },
+      "AlertFarDistance": {
+        "Value": 4096.0
+      },
+      "ThreatenedFarDistance": {
+        "Value": 4096.0
+      },
+      "ShouldUseDotProductForThreatEvents": {
+        "Value": 1.0
+      },
+      "ThreatEventsDotProductFailureMultiplier": {
+        "Value": 0.8
+      },
+      "PlayerFacingNearTargetedThreatenedDotProductComparisonValue": {
+        "Value": 0.1
+      },
+      "PlayerFacingFarTargetedThreatenedDotProductComparisonValue": {
+        "Value": 0.05
+      },
+      "ShouldTrackPerPlayer": {
+        "Value": 1.0
+      },
+      "EventsToTrack": [
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumBotsThreatened"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumBotsAlerted"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumBotsUnaware"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumBotsDBNO"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumBossesThreatened"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumCamerasThreatened"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumCamerasAlerted"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumCamerasUnaware"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumTurretsThreatened"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumTurretsAlerted"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.NumTurretsUnaware"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        },
+        {
+          "EventTag": {
+            "TagName": "GameplayDataTracker.Events.TargetedBotThreatened"
+          },
+          "CoolDownRate": {
+            "Value": 0.0,
+            "Curve": {
+              "CurveTable": null,
+              "RowName": "None"
+            }
+          },
+          "ContributionType": "EFortGameplayDataTrackerEventContributionType::Set"
+        }
+      ],
+      "AccumulationsToTrack": [
+        {
+          "AccumulationTag": {
+            "TagName": "GameplayDataTracker.Accumulations.ThreatenedLevel"
+          },
+          "Contributions": [
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumBossesThreatened"
+              },
+              "EventValueMultiplier": {
+                "Value": 10.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumBotsThreatened"
+              },
+              "EventValueMultiplier": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumTurretsThreatened"
+              },
+              "EventValueMultiplier": {
+                "Value": 2.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumTurretsAlerted"
+              },
+              "EventValueMultiplier": {
+                "Value": 3.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            }
+          ],
+          "TrackedRanges": [
+            {
+              "RangeTag": {
+                "TagName": "GameplayDataTracker.Ranges.ThreatenedLevel.Low"
+              },
+              "LowerThreshold": {
+                "EnterValue": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "UpperThreshold": {
+                "EnterValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "RangeChangedInternalDelegate": {
+                "InvocationList": []
+              },
+              "bIsCurrentlyInRange": false
+            },
+            {
+              "RangeTag": {
+                "TagName": "GameplayDataTracker.Ranges.ThreatenedLevel.Medium"
+              },
+              "LowerThreshold": {
+                "EnterValue": {
+                  "Value": 5.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "UpperThreshold": {
+                "EnterValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "RangeChangedInternalDelegate": {
+                "InvocationList": []
+              },
+              "bIsCurrentlyInRange": false
+            },
+            {
+              "RangeTag": {
+                "TagName": "GameplayDataTracker.Ranges.ThreatenedLevel.High"
+              },
+              "LowerThreshold": {
+                "EnterValue": {
+                  "Value": 10.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": 5.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "UpperThreshold": {
+                "EnterValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "RangeChangedInternalDelegate": {
+                "InvocationList": []
+              },
+              "bIsCurrentlyInRange": false
+            }
+          ],
+          "CurrentValue": 0.0
+        },
+        {
+          "AccumulationTag": {
+            "TagName": "GameplayDataTracker.Accumulations.AlertedLevel"
+          },
+          "Contributions": [
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumBotsAlerted"
+              },
+              "EventValueMultiplier": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumCamerasAlerted"
+              },
+              "EventValueMultiplier": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumCamerasThreatened"
+              },
+              "EventValueMultiplier": {
+                "Value": 5.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            }
+          ],
+          "TrackedRanges": [
+            {
+              "RangeTag": {
+                "TagName": "GameplayDataTracker.Ranges.AlertedLevel.Low"
+              },
+              "LowerThreshold": {
+                "EnterValue": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "UpperThreshold": {
+                "EnterValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "RangeChangedInternalDelegate": {
+                "InvocationList": []
+              },
+              "bIsCurrentlyInRange": false
+            }
+          ],
+          "CurrentValue": 0.0
+        },
+        {
+          "AccumulationTag": {
+            "TagName": "GameplayDataTracker.Accumulations.UnawareLevel"
+          },
+          "Contributions": [
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumBotsUnaware"
+              },
+              "EventValueMultiplier": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumCamerasUnaware"
+              },
+              "EventValueMultiplier": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            },
+            {
+              "EventTag": {
+                "TagName": "GameplayDataTracker.Events.NumTurretsUnaware"
+              },
+              "EventValueMultiplier": {
+                "Value": 1.0,
+                "Curve": {
+                  "CurveTable": null,
+                  "RowName": "None"
+                }
+              },
+              "CurrentValue": 0.0
+            }
+          ],
+          "TrackedRanges": [
+            {
+              "RangeTag": {
+                "TagName": "GameplayDataTracker.Ranges.UnawareLevel.Low"
+              },
+              "LowerThreshold": {
+                "EnterValue": {
+                  "Value": 1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "UpperThreshold": {
+                "EnterValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                },
+                "ExitValue": {
+                  "Value": -1.0,
+                  "Curve": {
+                    "CurveTable": null,
+                    "RowName": "None"
+                  }
+                }
+              },
+              "RangeChangedInternalDelegate": {
+                "InvocationList": []
+              },
+              "bIsCurrentlyInRange": false
+            }
+          ],
+          "CurrentValue": 0.0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "Type": "FortTaggedSoundBank",
+    "Name": "SoundBank_MANG_Meowscles",
+    "Class": "UScriptClass'FortTaggedSoundBank'",
+    "Properties": {
+      "FlattenedResponseMap": [
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.Idle"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_Idle_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_Idle_Cue.0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.Suspicious"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_Suspicious_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_Suspicious_Cue.0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.FullAlert"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_FullAlert_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_FullAlert_Cue.0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.LostTarget"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_FullAlertLostTarget_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_FullAlertLostTarget_Cue.0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.ReturnToIdle"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_SuspiciousReturnToIdle_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_SuspiciousReturnToIdle_Cue.0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.Interrogate"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_Interrogation_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_Interrogation_Cue.0"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "Key": {
+            "TagName": "Pawn.Athena.NPC.Sound.Voice.DBNO"
+          },
+          "Value": {
+            "CueList": [
+              {
+                "Requirements": {
+                  "TokenStreamVersion": 0,
+                  "TagDictionary": [],
+                  "QueryTokenStream": [],
+                  "UserDescription": "",
+                  "AutoDescription": ""
+                },
+                "Sound": {
+                  "ObjectName": "SoundCue'Henchman_Heavy_Meowscles_DBNOStart_Cue'",
+                  "ObjectPath": "FortniteGame/Content/Sounds/Fort_Human_Barks/MANGMeowscles/Henchman_Heavy_Meowscles_DBNOStart_Cue.0"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

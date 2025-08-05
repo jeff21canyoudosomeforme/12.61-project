@@ -1,0 +1,11 @@
+[
+  {
+    "Type": "UserDefinedStruct",
+    "Name": "Structure_MANG_Spawner_SpawnGroupBuckets",
+    "Class": "UScriptClass'UserDefinedStruct'",
+    "Properties": {
+      "Guid": "5368103D-424AA83E-DAB0B692-099FEB89"
+    },
+    "StructFlags": 65576
+  }
+]

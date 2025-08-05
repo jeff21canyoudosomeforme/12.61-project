@@ -1,0 +1,92 @@
+[
+  {
+    "Type": "UserDefinedEnum",
+    "Name": "Enum_MANG_Security_ID",
+    "Class": "UScriptClass'UserDefinedEnum'",
+    "Properties": {
+      "DisplayNameMap": [
+        {
+          "Key": "NewEnumerator0",
+          "Value": {
+            "CultureInvariantString": "N/A"
+          }
+        },
+        {
+          "Key": "NewEnumerator1",
+          "Value": {
+            "CultureInvariantString": "ID 1"
+          }
+        },
+        {
+          "Key": "NewEnumerator2",
+          "Value": {
+            "CultureInvariantString": "ID 2"
+          }
+        },
+        {
+          "Key": "NewEnumerator3",
+          "Value": {
+            "CultureInvariantString": "ID 3"
+          }
+        },
+        {
+          "Key": "NewEnumerator4",
+          "Value": {
+            "CultureInvariantString": "ID 4"
+          }
+        },
+        {
+          "Key": "NewEnumerator5",
+          "Value": {
+            "CultureInvariantString": "ID 5"
+          }
+        },
+        {
+          "Key": "NewEnumerator6",
+          "Value": {
+            "CultureInvariantString": "ID 6"
+          }
+        },
+        {
+          "Key": "NewEnumerator7",
+          "Value": {
+            "CultureInvariantString": "ID 7"
+          }
+        },
+        {
+          "Key": "NewEnumerator8",
+          "Value": {
+            "CultureInvariantString": "ID 8"
+          }
+        },
+        {
+          "Key": "NewEnumerator9",
+          "Value": {
+            "CultureInvariantString": "ID 9"
+          }
+        },
+        {
+          "Key": "NewEnumerator10",
+          "Value": {
+            "CultureInvariantString": "ID 10"
+          }
+        }
+      ]
+    },
+    "Names": {
+      "Enum_MANG_Security_ID::NewEnumerator0": 0,
+      "Enum_MANG_Security_ID::NewEnumerator1": 1,
+      "Enum_MANG_Security_ID::NewEnumerator2": 2,
+      "Enum_MANG_Security_ID::NewEnumerator3": 3,
+      "Enum_MANG_Security_ID::NewEnumerator4": 4,
+      "Enum_MANG_Security_ID::NewEnumerator5": 5,
+      "Enum_MANG_Security_ID::NewEnumerator6": 6,
+      "Enum_MANG_Security_ID::NewEnumerator7": 7,
+      "Enum_MANG_Security_ID::NewEnumerator8": 8,
+      "Enum_MANG_Security_ID::NewEnumerator9": 9,
+      "Enum_MANG_Security_ID::NewEnumerator10": 10,
+      "Enum_MANG_Security_ID::Enum_MANG_Security_MAX": 11
+    },
+    "CppForm": "Namespaced"
+  }
+]

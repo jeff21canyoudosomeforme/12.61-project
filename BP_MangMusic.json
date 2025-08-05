@@ -1,0 +1,349 @@
+[
+  {
+    "Type": "Function",
+    "Name": "ExecuteUbergraph_BP_MangMusic",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final"
+  },
+  {
+    "Type": "Function",
+    "Name": "ReceiveEndPlay",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "SuperStruct": {
+      "ObjectName": "Function'Actor:ReceiveEndPlay'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": {
+      "ObjectName": "Enum'EEndPlayReason'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "EventGraphCallOffset": 36
+  },
+  {
+    "Type": "Function",
+    "Name": "ReceiveBeginPlay",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "SuperStruct": {
+      "ObjectName": "Function'Actor:ReceiveBeginPlay'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "FunctionFlags": "FUNC_Event | FUNC_Protected | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "RegisterBots",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Private | FUNC_Delegate | FUNC_HasDefaults | FUNC_NetClient",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "RegisterCameras",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Private | FUNC_Delegate | FUNC_HasDefaults | FUNC_NetClient",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "RegisterTurrets",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Private | FUNC_Delegate | FUNC_HasDefaults | FUNC_NetClient",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "StartCheckingListenerDistance",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphCallOffset": 196
+  },
+  {
+    "Type": "Function",
+    "Name": "ListenerCheck",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent | FUNC_EditorOnly",
+    "EventGraphCallOffset": 16777216
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRep_RegisteredCameras",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_DLLImport | FUNC_BlueprintCallable | FUNC_BlueprintPure",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 169678847
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRep_RegisteredTurrets",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_DLLImport | FUNC_BlueprintCallable | FUNC_BlueprintPure",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 186456063
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRep_TimeAllHenchmenEliminated",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphCallOffset": -16711679
+  },
+  {
+    "Type": "Function",
+    "Name": "SetTimeAllHenchmenEliminated",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final | FUNC_RequiredAPI | FUNC_BlueprintAuthorityOnly | FUNC_BlueprintCosmetic | FUNC_Net",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 4
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "BP_MangMusic_C",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Properties": {
+      "NumReplicatedProperties": 3,
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'BP_MangMusic_C:SimpleConstructionScript_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.20"
+      },
+      "UberGraphFunction": {
+        "ObjectName": "Function'BP_MangMusic_C:ExecuteUbergraph_BP_MangMusic'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.0"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'Actor'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "Children": [
+      {
+        "ObjectName": "Function'BP_MangMusic_C:SetTimeAllHenchmenEliminated'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.11"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:OnRep_TimeAllHenchmenEliminated'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.10"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:OnRep_RegisteredTurrets'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.9"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:OnRep_RegisteredCameras'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.8"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:ListenerCheck'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.7"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:StartCheckingListenerDistance'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.6"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:RegisterTurrets'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.5"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:RegisterCameras'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.4"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:RegisterBots'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.3"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:ReceiveBeginPlay'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.2"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:ReceiveEndPlay'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.1"
+      },
+      {
+        "ObjectName": "Function'BP_MangMusic_C:ExecuteUbergraph_BP_MangMusic'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.0"
+      }
+    ],
+    "ClassFlags": "CLASS_DefaultConfig | CLASS_Config | CLASS_Optional",
+    "ClassConfigName": "RegisteredBots",
+    "ClassGeneratedBy": null,
+    "Interfaces": [
+      {
+        "Class": {
+          "ObjectName": "MangDataTracker_C'BP_MangMusic_C:MangDataTracker_GEN_VARIABLE'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.15"
+        },
+        "PointerOffset": 67589,
+        "bImplementedByK2": false
+      }
+    ]
+  },
+  {
+    "Type": "BP_MangMusic_C",
+    "Name": "Default__BP_MangMusic_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.BP_MangMusic_C'",
+    "Properties": {
+      "UberGraphFrame": {},
+      "ListenerCheckTimerHandle": {
+        "Handle": 0
+      },
+      "ListenerCheckFrequencySeconds": {
+        "Value": 5.0,
+        "Curve": {
+          "CurveTable": null,
+          "RowName": "None"
+        }
+      },
+      "MusicEnterRange": {
+        "Value": 18000.0,
+        "Curve": {
+          "CurveTable": null,
+          "RowName": "None"
+        }
+      },
+      "MusicExitRange": {
+        "Value": 19500.0,
+        "Curve": {
+          "CurveTable": null,
+          "RowName": "None"
+        }
+      },
+      "TimeAllHenchmenEliminated": -1.0,
+      "bReplicates": true,
+      "NetDormancy": "DORM_DormantAll",
+      "NetCullDistanceSquared": 400000000.0,
+      "NetUpdateFrequency": 5.0
+    }
+  },
+  {
+    "Type": "AudioComponent",
+    "Name": "AttenuationPreview_GEN_VARIABLE",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'AudioComponent'"
+  },
+  {
+    "Type": "MangDataTracker_C",
+    "Name": "MangDataTracker_GEN_VARIABLE",
+    "Outer": "BP_MangMusic_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/MangDataTracker.MangDataTracker_C'",
+    "Template": {
+      "ObjectName": "MangDataTracker_C'Default__MangDataTracker_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.11"
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot_GEN_VARIABLE",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'SceneComponent'"
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_0",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "SceneComponent'BP_MangMusic_C:DefaultSceneRoot_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.16"
+      },
+      "ChildNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_2'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.19"
+        }
+      ],
+      "VariableGuid": "5B6DF35D-4DAB4430-DB839E82-85B6B94D",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_1",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "BlueprintGeneratedClass'MangDataTracker_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/MangDataTracker.10"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "MangDataTracker_C'BP_MangMusic_C:MangDataTracker_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.15"
+      },
+      "VariableGuid": "E1E3FDDF-453E6EDE-01213C8A-FD2A5498",
+      "InternalVariableName": "MangDataTracker"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_2",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'AudioComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "AudioComponent'BP_MangMusic_C:AttenuationPreview_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.14"
+      },
+      "VariableGuid": "BCDDDB56-4771F44A-FD2D0B96-C8090285",
+      "InternalVariableName": "AttenuationPreview"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_0",
+    "Outer": "BP_MangMusic_C",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Properties": {
+      "RootNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.17"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.18"
+        }
+      ],
+      "AllNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.17"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.18"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_2'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.19"
+        }
+      ],
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'BP_MangMusic_C:SimpleConstructionScript_0.SCS_Node_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.17"
+      }
+    }
+  }
+]

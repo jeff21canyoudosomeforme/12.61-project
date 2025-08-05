@@ -1,0 +1,115 @@
+[
+  {
+    "Type": "Function",
+    "Name": "ExecuteUbergraph_HACK_MangMusicReference",
+    "Outer": "HACK_MangMusicReference_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 687865856
+  },
+  {
+    "Type": "Function",
+    "Name": "ReceiveBeginPlay",
+    "Outer": "HACK_MangMusicReference_C",
+    "Class": "UScriptClass'Function'",
+    "SuperStruct": {
+      "ObjectName": "Function'Actor:ReceiveBeginPlay'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "FunctionFlags": "FUNC_Event | FUNC_Protected | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "HACK_MangMusicReference_C",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Properties": {
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'HACK_MangMusicReference_C:SimpleConstructionScript_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.6"
+      },
+      "UberGraphFunction": {
+        "ObjectName": "Function'HACK_MangMusicReference_C:ExecuteUbergraph_HACK_MangMusicReference'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.0"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'Actor'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "Children": [
+      {
+        "ObjectName": "Function'HACK_MangMusicReference_C:ReceiveBeginPlay'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.1"
+      },
+      {
+        "ObjectName": "Function'HACK_MangMusicReference_C:ExecuteUbergraph_HACK_MangMusicReference'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.0"
+      }
+    ],
+    "FuncMap": {
+      "/Game/Athena/AI/MANG/BP_MangMusic_16777215": null
+    }
+  },
+  {
+    "Type": "HACK_MangMusicReference_C",
+    "Name": "Default__HACK_MangMusicReference_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.HACK_MangMusicReference_C'",
+    "Properties": {
+      "UberGraphFrame": {},
+      "MangMusicClassReference": {
+        "ObjectName": "BlueprintGeneratedClass'BP_MangMusic_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangMusic.12"
+      },
+      "bHidden": true
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot_GEN_VARIABLE",
+    "Outer": "HACK_MangMusicReference_C",
+    "Class": "UScriptClass'SceneComponent'"
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_0",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "SceneComponent'HACK_MangMusicReference_C:DefaultSceneRoot_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.4"
+      },
+      "VariableGuid": "99BADFEA-413424BC-B8A1FEAE-9210B7B1",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_0",
+    "Outer": "HACK_MangMusicReference_C",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Properties": {
+      "RootNodes": [
+        {
+          "ObjectName": "SCS_Node'HACK_MangMusicReference_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.5"
+        }
+      ],
+      "AllNodes": [
+        {
+          "ObjectName": "SCS_Node'HACK_MangMusicReference_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.5"
+        }
+      ],
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'HACK_MangMusicReference_C:SimpleConstructionScript_0.SCS_Node_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.5"
+      }
+    }
+  }
+]

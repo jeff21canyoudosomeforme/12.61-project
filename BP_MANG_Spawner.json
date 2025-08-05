@@ -1,0 +1,1885 @@
+[
+  {
+    "Type": "Function",
+    "Name": "ExecuteUbergraph_BP_MANG_Spawner",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": -1459617794
+  },
+  {
+    "Type": "Function",
+    "Name": "TryToLeashAIAgain",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "LeashAI",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "IdleChatterLoop",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRoundResetEvent",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "AlertDispatcherAggro_Event",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Private | FUNC_Delegate | FUNC_HasDefaults"
+  },
+  {
+    "Type": "Function",
+    "Name": "SetupAIDeathEvents",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "TrySpawnAI",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "AllAIDead",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "ResetHenchmen",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "ResetDoOnce",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_BlueprintCallable | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnDied_Henchman",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "BndEvt__StaticMeshTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 1
+  },
+  {
+    "Type": "Function",
+    "Name": "ReceiveBeginPlay",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "SuperStruct": {
+      "ObjectName": "Function'Actor:ReceiveBeginPlay'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "FunctionFlags": "FUNC_Event | FUNC_Protected | FUNC_BlueprintEvent"
+  },
+  {
+    "Type": "Function",
+    "Name": "OnReady_086E76ED4BAB95CF20B6779EE9D0734E",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_MulticastDelegate | FUNC_Public",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 65536
+  },
+  {
+    "Type": "Function",
+    "Name": "AssignDataToVariables",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_NetRequest | FUNC_NetClient",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 2
+  },
+  {
+    "Type": "Function",
+    "Name": "SpawnAndConfigureAI",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_NetRequest",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "AssignPatrolToNPC",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": -188
+  },
+  {
+    "Type": "Function",
+    "Name": "SetSpawnGroupBucketsIntoPatrolsAndBotData",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "WipeHenchmen",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Final",
+    "EventGraphFunction": {
+      "ObjectName": "Function'BP_MANG_Spawner_C:ExecuteUbergraph_BP_MANG_Spawner'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.0"
+    },
+    "EventGraphCallOffset": 1
+  },
+  {
+    "Type": "Function",
+    "Name": "RespawnHenchmen",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "WipeAndRespawnHenchmen",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphCallOffset": 734
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRep_CurrentlyPlayingMusic",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Native | FUNC_MulticastDelegate | FUNC_Public | FUNC_Protected | FUNC_NetClient | FUNC_DLLImport | FUNC_BlueprintPure | FUNC_Const",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "PlayMusic",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "GetMusicController",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_NetRequest",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 256
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRep_ShouldCreateMusicController",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_Native | FUNC_MulticastDelegate | FUNC_Public | FUNC_Protected | FUNC_NetClient | FUNC_DLLImport | FUNC_BlueprintPure | FUNC_Const",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "AuthorityConfigureMusicBP",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_NetRequest",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 2048
+  },
+  {
+    "Type": "Function",
+    "Name": "OnRep_TimeAllHenchmenEliminated",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_NetClient",
+    "EventGraphFunction": null,
+    "EventGraphCallOffset": 134217728
+  },
+  {
+    "Type": "Function",
+    "Name": "AreAllHenchmenEliminated",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "Function",
+    "Name": "SetupCameras",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None"
+  },
+  {
+    "Type": "Function",
+    "Name": "SetupTurrets",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_None"
+  },
+  {
+    "Type": "Function",
+    "Name": "ApplyReplicationFrequencyOptimizations",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'Function'",
+    "FunctionFlags": "FUNC_RequiredAPI | FUNC_BlueprintAuthorityOnly | FUNC_BlueprintCosmetic | FUNC_Net | FUNC_NetReliable",
+    "EventGraphFunction": null
+  },
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Properties": {
+      "NumReplicatedProperties": 3,
+      "DynamicBindingObjects": [
+        {
+          "ObjectName": "ComponentDelegateBinding'BP_MANG_Spawner_C:ComponentDelegateBinding_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.36"
+        }
+      ],
+      "ComponentTemplates": [
+        {
+          "ObjectName": "InfiltrationStatusComponent'BP_MANG_Spawner_C:NODE_AddInfiltrationStatusComponent-0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.37"
+        }
+      ],
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'BP_MANG_Spawner_C:SimpleConstructionScript_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.44"
+      },
+      "UberGraphFunction": {
+        "ObjectName": "Function'BP_MANG_Spawner_C:ExecuteUbergraph_BP_MANG_Spawner'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.0"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "Class'Actor'",
+      "ObjectPath": "/Script/Engine"
+    },
+    "Children": [
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:ApplyReplicationFrequencyOptimizations'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.31"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:SetupTurrets'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.30"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:SetupCameras'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.29"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:AreAllHenchmenEliminated'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.28"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:OnRep_TimeAllHenchmenEliminated'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.27"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:AuthorityConfigureMusicBP'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.26"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:OnRep_ShouldCreateMusicController'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.25"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:GetMusicController'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.24"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:PlayMusic'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.23"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:OnRep_CurrentlyPlayingMusic'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.22"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:WipeAndRespawnHenchmen'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.21"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:RespawnHenchmen'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.20"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:WipeHenchmen'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.19"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:SetSpawnGroupBucketsIntoPatrolsAndBotData'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.18"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:AssignPatrolToNPC'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.17"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:SpawnAndConfigureAI'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.16"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:AssignDataToVariables'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.15"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:OnReady_086E76ED4BAB95CF20B6779EE9D0734E'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.14"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:ReceiveBeginPlay'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.13"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:BndEvt__StaticMeshTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.12"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:OnDied_Henchman'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.11"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:ResetDoOnce'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.10"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:ResetHenchmen'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.9"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:AllAIDead'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.8"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:TrySpawnAI'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.7"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:SetupAIDeathEvents'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.6"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:AlertDispatcherAggro_Event'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.5"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:OnRoundResetEvent'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.4"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:IdleChatterLoop'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.3"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:LeashAI'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.2"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:TryToLeashAIAgain'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.1"
+      },
+      {
+        "ObjectName": "Function'BP_MANG_Spawner_C:ExecuteUbergraph_BP_MANG_Spawner'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.0"
+      }
+    ],
+    "ClassFlags": "CLASS_Deprecated | CLASS_HideDropDown | CLASS_GlobalUserConfig | CLASS_Intrinsic | CLASS_ConfigDoNotCheckDefaults | CLASS_NewerVersionExists",
+    "ClassWithin": {
+      "ObjectName": "Function'BP_MANG_Spawner_C:TryToLeashAIAgain'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.1"
+    },
+    "ClassConfigName": "/Engine/BasicShapes/Cube_-407",
+    "ClassGeneratedBy": null
+  },
+  {
+    "Type": "BP_MANG_Spawner_C",
+    "Name": "Default__BP_MANG_Spawner_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.BP_MANG_Spawner_C'",
+    "Properties": {
+      "UberGraphFrame": {},
+      "Handle_ChanceToSpawn": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.ShouldSpawn"
+      },
+      "Handle_MinAmountToSpawn": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.MinAmountToSpawn"
+      },
+      "Handle_MaxAmountToSpawn": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.MaxAmountToSpawn"
+      },
+      "Handle_ChanceToSpawnShields": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.BlueChance"
+      },
+      "Handle_ChanceToSpawnHealth": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.GreenChance"
+      },
+      "Handle_ShieldMinAmount": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.BlueMin"
+      },
+      "Handle_ShieldMaxAmount": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.BlueMax"
+      },
+      "Handle_HealthMinAmount": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.GreenMin"
+      },
+      "Handle_HealthMaxAmount": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Galileo.Spawner.GreenMax"
+      },
+      "DebugDuration": -1.0,
+      "DebugRespawnDelayAfterAllHenchmenAreDepleted": 2.0,
+      "ShouldWaitForNavMeshBeforeSpawning": true,
+      "GE_Faction_Alter": {
+        "ObjectName": "BlueprintGeneratedClass'GE_Athena_TestMap_Grant_AlterFaction_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/TestAssets/Blueprints/BuffGranterGEs/GE_Athena_TestMap_Grant_AlterFaction.0"
+      },
+      "GE_Faction_Ego": {
+        "ObjectName": "BlueprintGeneratedClass'GE_Athena_TestMap_Grant_EgoFaction_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/TestAssets/Blueprints/BuffGranterGEs/GE_Athena_TestMap_Grant_EgoFaction.0"
+      },
+      "GE_Faction_Default_POI_OilRig": {
+        "ObjectName": "BlueprintGeneratedClass'GE_Athena_Faction_Default_POI_OilRig_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Abilities/GE_Athena_Faction_Default_POI_OilRig.0"
+      },
+      "GE_Faction_Default_POI_MountainBase": {
+        "ObjectName": "BlueprintGeneratedClass'GE_Athena_Faction_Default_POI_MountainBase_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Abilities/GE_Athena_Faction_Default_POI_MountainBase.0"
+      },
+      "GE_Faction_Default_POI_SJI": {
+        "ObjectName": "BlueprintGeneratedClass'GE_Athena_Faction_Default_POI_SJI_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/Abilities/GE_Athena_Faction_Default_POI_SJI.0"
+      },
+      "SpawnerFactionTag": {
+        "TagName": "None"
+      },
+      "MusicBackground": {
+        "ObjectName": "SoundCue'MANG_Infiltrate_Music_Proto_Cue'",
+        "ObjectPath": "FortniteGame/Content/Sounds/Fort_Music/MANG/PrototypeWaves/MANG_Infiltrate_Music_Proto_Cue.0"
+      },
+      "MusicOminous": {
+        "ObjectName": "SoundCue'MANG_Suspicious_Music_Proto_Cue'",
+        "ObjectPath": "FortniteGame/Content/Sounds/Fort_Music/MANG/PrototypeWaves/MANG_Suspicious_Music_Proto_Cue.0"
+      },
+      "MusicCombat": {
+        "ObjectName": "SoundCue'MANG_Alerted_Music_Proto_Cue'",
+        "ObjectPath": "FortniteGame/Content/Sounds/Fort_Music/MANG/PrototypeWaves/MANG_Alerted_Music_Proto_Cue.0"
+      },
+      "MusicVictory": {
+        "ObjectName": "SoundCue'MANG_Victory_Music_Proto_Cue'",
+        "ObjectPath": "FortniteGame/Content/Sounds/Fort_Music/MANG/PrototypeWaves/MANG_Victory_Music_Proto_Cue.0"
+      },
+      "HenchmanTypesEgo": [
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Pistol_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Pistol_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Assault_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Assault_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_SMG_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_SMG_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Sniper_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Sniper_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Minigun_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Minigun_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_Agency_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_Agency_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_MountainBase_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_MountainBase_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_OilRig_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_OilRig_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_SJI_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_SJI_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_Yacht_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_Yacht_Ego.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_HDP'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_HDP.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_HMW_Ego'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_HMW_Ego.1"
+        }
+      ],
+      "HenchmanTypesAlter": [
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Pistol_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Pistol_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Assault_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Assault_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_SMG_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_SMG_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Sniper_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Sniper_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Minigun_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Minigun_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_Agency_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_Agency_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_MountainBase_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_MountainBase_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_OilRig_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_OilRig_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_SJI_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_SJI_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_Yacht_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_Yacht_Alter.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_HDP'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_HDP.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_HMW_Alter'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_HMW_Alter.1"
+        }
+      ],
+      "HenchmanTypesDefault": [
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Pistol_Default'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Pistol_Default.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Assault_Default'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Assault_Default.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_SMG_Default'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_SMG_Default.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Sniper_Default'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Sniper_Default.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_Minigun'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_Minigun.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_Agency'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_Agency.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_MountainBase'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_MountainBase.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_OilRig'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_OilRig.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_SJI'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_SJI.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_Yacht'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_Yacht.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_HDP'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_HDP.1"
+        },
+        {
+          "ObjectName": "FortAthenaAIBotCustomizationData'BotData_MANG_POI_HMW'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BotData/BotData_MANG_POI_HMW.1"
+        }
+      ],
+      "ShouldPlayMusic": true,
+      "TestForcedFactionTag": {
+        "TagName": "None"
+      },
+      "PerPOILocationMasterSpawnControl": [
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator0",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.OilRig"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator1",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.Yacht"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator2",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.SharkIsland"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator3",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.MountainBase"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator4",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.Agency"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator6",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.StaticEgo"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator7",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.StaticAlter"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator8",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.AbandonedHouse"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator9",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.GasStation"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator10",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.PleasantSoccer"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator11",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.RadioStation"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator12",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.REMHouse"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator15",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.ShouldSpawn.BoxFactory"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator5",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.TestPlaceHolder.1"
+            }
+          }
+        }
+      ],
+      "ShouldPlayMusicDataRow": {
+        "Value": 1.0,
+        "Curve": {
+          "CurveTable": {
+            "ObjectName": "CurveTable'AthenaGameData'",
+            "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+          },
+          "RowName": "Default.Mang.Music.ShouldPlay"
+        }
+      },
+      "TimeAllHenchmenEliminated": -1.0,
+      "DefenseTeamSpyLTM": "EFortTeam::HumanPvP_Team2",
+      "SpyLTMPlaylistTags": {
+        "TagName": "Athena.Playlist.Infiltration"
+      },
+      "PerPOILeashRadius": [
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator0",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.OilRig"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator1",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.Yacht"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator2",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.SharkIsland"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator3",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.MountainBase"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator4",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.Agency"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator8",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.AbandonedHouse"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator9",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.GasStation"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator10",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.PleasantSoccer"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator11",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.RadioStation"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator12",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.REMHouse"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator15",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Leash.BoxFactory"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator5",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.TestPlaceHolder.1"
+            }
+          }
+        }
+      ],
+      "PerPOILocationMasterBossControl": [
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator0",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Boss.ShouldSpawn.OilRig"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator1",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Boss.ShouldSpawn.Yacht"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator2",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Boss.ShouldSpawn.SharkIsland"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator3",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.Boss.ShouldSpawn.MountainBase"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator4",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.BossShouldSpawn.Agency"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator15",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.MANG.BossShouldSpawn.BoxFactory"
+            }
+          }
+        },
+        {
+          "Key": "Enum_Athena_S12POI_Wars::NewEnumerator5",
+          "Value": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.TestPlaceHolder.1"
+            }
+          }
+        }
+      ],
+      "BBKeyLeashLocation": "AIEvaluator_Leash_Location",
+      "BBKeyLeashRadius": "AIEvaluator_Leash_OuterRadius",
+      "LeashRadius": 500.0,
+      "DeathDropAmmoListDefault": [
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.LightAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.LightAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MiniGunAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MiniGunAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": null,
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "None"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        }
+      ],
+      "DeathDropAmmoListEgoAndAlter": [
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.LightAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.LightAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsHeavy'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsHeavy.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.HeavyAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MiniGunAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsLight'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsLight.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MiniGunAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": null,
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "None"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        },
+        {
+          "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": {
+            "ObjectName": "FortAmmoItemDefinition'AthenaAmmoDataBulletsMedium'",
+            "ObjectPath": "FortniteGame/Content/Athena/Items/Ammo/AthenaAmmoDataBulletsMedium.0"
+          },
+          "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+            "Value": 1.0,
+            "Curve": {
+              "CurveTable": {
+                "ObjectName": "CurveTable'AthenaGameData'",
+                "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+              },
+              "RowName": "Default.Mang.Spawner.MediumAmmoCount"
+            }
+          }
+        }
+      ],
+      "ChosenDeathDropAmmo": {
+        "AmmoDefinition_30_32771C6541F9A6FA32734EA4B7A7B0C3": null,
+        "AmmoCount_31_7806ADCF49F0DED27154D6841B555B51": {
+          "Value": 0.0,
+          "Curve": {
+            "CurveTable": null,
+            "RowName": "None"
+          }
+        }
+      },
+      "Handle_ShouldDropAmmo": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.ShouldDropAmmo"
+      },
+      "Handle_DropInv": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.DropInv"
+      },
+      "Handle_CullDistanceInterior": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.InteriorCullDistanceSquared"
+      },
+      "Handle_CullDistanceExterior": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.ExteriorCullDistanceSquared"
+      },
+      "Handle_Default_BaseShield": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.BaseShield"
+      },
+      "Handle_Boss_BaseShield": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.Spawner.BaseShieldBoss"
+      },
+      "BossHenchmanReplacementType": "Enum_MANG_Types::NewEnumerator1",
+      "Handle_ShouldApplyRepFrequencyOptimization": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.ShouldApplyReplicationFrequencyOptimization"
+      },
+      "Handle_ShouldApplyRepFrequencyOptimization_Boss": {
+        "CurveTable": {
+          "ObjectName": "CurveTable'AthenaGameData'",
+          "ObjectPath": "FortniteGame/Content/Athena/Balance/DataTables/AthenaGameData.0"
+        },
+        "RowName": "Default.Mang.ShouldApplyReplicationFrequencyOptimization.Boss"
+      },
+      "SpyLTMHenchmanNavFilter": {
+        "ObjectName": "BlueprintGeneratedClass'NavFilter_Phoebe_NoSmashable_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/Phoebe/NavFilter/NavFilter_Phoebe_NoSmashable.0"
+      },
+      "CalendarEventMustHaveThisAcivitySettingToSpawnHenchmen": true,
+      "bHidden": true,
+      "bCanBeDamaged": false,
+      "NetDormancy": "DORM_Initial",
+      "NetCullDistanceSquared": 4000000.0,
+      "NetUpdateFrequency": 5.0
+    }
+  },
+  {
+    "Type": "Athena_FactionSelection_AlterEgo_C",
+    "Name": "Athena_FactionSelection_AlterEgo_GEN_VARIABLE",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/Items/Factions/Athena_FactionSelection_AlterEgo.Athena_FactionSelection_AlterEgo_C'",
+    "Template": {
+      "ObjectName": "Athena_FactionSelection_AlterEgo_C'Default__Athena_FactionSelection_AlterEgo_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/Items/Factions/Athena_FactionSelection_AlterEgo.7"
+    }
+  },
+  {
+    "Type": "AudioComponent",
+    "Name": "MusicAttenuationPreview_GEN_VARIABLE",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'AudioComponent'"
+  },
+  {
+    "Type": "ComponentDelegateBinding",
+    "Name": "ComponentDelegateBinding_0",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'ComponentDelegateBinding'",
+    "Properties": {
+      "ComponentDelegateBindings": [
+        {
+          "ComponentPropertyName": "StaticMeshTrigger",
+          "DelegatePropertyName": "OnComponentBeginOverlap",
+          "FunctionNameToBind": "BndEvt__StaticMeshTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "InfiltrationStatusComponent",
+    "Name": "NODE_AddInfiltrationStatusComponent-0",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'InfiltrationStatusComponent'"
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot_GEN_VARIABLE",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'SceneComponent'"
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_0",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "SceneComponent'BP_MANG_Spawner_C:DefaultSceneRoot_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.38"
+      },
+      "ChildNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.40"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_2'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.41"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_4'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.42"
+        }
+      ],
+      "VariableGuid": "9A8F8F31-4AC4E3D4-713F00A1-3BDC8682",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_1",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'TextRenderComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": null,
+      "VariableGuid": "B954348B-49CCE903-276AF7A9-9B405532",
+      "InternalVariableName": "TextRender"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_2",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'StaticMeshComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "StaticMeshComponent'BP_MANG_Spawner_C:StaticMeshTrigger_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.45"
+      },
+      "VariableGuid": "C0A224AC-4BA5C970-9428F6AF-F482BE98",
+      "InternalVariableName": "StaticMeshTrigger"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_4",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'AudioComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "AudioComponent'BP_MANG_Spawner_C:MusicAttenuationPreview_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.35"
+      },
+      "VariableGuid": "A5A547FD-4A687D0B-C7046388-10D29642",
+      "InternalVariableName": "MusicAttenuationPreview"
+    }
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_5",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "BlueprintGeneratedClass'Athena_FactionSelection_AlterEgo_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/Items/Factions/Athena_FactionSelection_AlterEgo.6"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "Athena_FactionSelection_AlterEgo_C'BP_MANG_Spawner_C:Athena_FactionSelection_AlterEgo_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.34"
+      },
+      "VariableGuid": "C3F72520-4A245244-89B62C9E-B469DFA5",
+      "InternalVariableName": "Athena_FactionSelection_AlterEgo"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_0",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Properties": {
+      "RootNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.39"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_5'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.43"
+        }
+      ],
+      "AllNodes": [
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_0'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.39"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_1'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.40"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_2'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.41"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_5'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.43"
+        },
+        {
+          "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_4'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.42"
+        }
+      ],
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'BP_MANG_Spawner_C:SimpleConstructionScript_0.SCS_Node_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MANG_Spawner.39"
+      }
+    }
+  },
+  {
+    "Type": "StaticMeshComponent",
+    "Name": "StaticMeshTrigger_GEN_VARIABLE",
+    "Outer": "BP_MANG_Spawner_C",
+    "Class": "UScriptClass'StaticMeshComponent'",
+    "Properties": {
+      "StaticMesh": {
+        "ObjectName": "StaticMesh'Cube'",
+        "ObjectPath": "Engine/Content/BasicShapes/Cube.1"
+      },
+      "OverrideMaterials": [
+        {
+          "ObjectName": "Material'M_water_bubble_01'",
+          "ObjectPath": "FortniteGame/Content/Packages/Fortress_Transylvania/Haunted_Forest/Swamps/Materials/M_water_bubble_01.0"
+        }
+      ],
+      "CanCharacterStepUpOn": "ECB_No",
+      "BodyInstance": {
+        "CollisionProfileName": "Trigger",
+        "CollisionResponses": {
+          "ResponseArray": [
+            {
+              "Channel": "WorldStatic",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "WorldDynamic",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "Pawn",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "Visibility",
+              "Response": "ECR_Ignore"
+            },
+            {
+              "Channel": "Camera",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "PhysicsBody",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "Vehicle",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "Destructible",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "FCC_Object_PawnAI",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "FCC_Object_Projectile",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "FCC_Object_ProjectileIgnoreAI",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "FCC_Object_ProjectileMesh",
+              "Response": "ECR_Overlap"
+            },
+            {
+              "Channel": "FCC_Object_Water",
+              "Response": "ECR_Overlap"
+            }
+          ]
+        }
+      },
+      "RelativeLocation": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 156.0
+      },
+      "RelativeScale3D": {
+        "X": 1.5,
+        "Y": 1.5,
+        "Z": 3.0
+      }
+    }
+  }
+]

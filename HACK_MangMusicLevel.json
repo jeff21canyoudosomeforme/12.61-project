@@ -1,0 +1,242 @@
+[
+  {
+    "Type": "BoxComponent",
+    "Name": "BoxComponent0",
+    "Outer": "LevelBounds_0",
+    "Class": "UScriptClass'BoxComponent'",
+    "Properties": {
+      "AreaClass": {
+        "ObjectName": "Class'FortMetaNavArea_Obstacles'",
+        "ObjectPath": "/Script/FortniteGame"
+      },
+      "BodyInstance": {
+        "MaxAngularVelocity": 3599.9998
+      },
+      "RelativeScale3D": {
+        "X": 256.0,
+        "Y": 256.0,
+        "Z": 256.0
+      }
+    }
+  },
+  {
+    "Type": "FortWorldSettings",
+    "Name": "FortWorldSettings",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'FortWorldSettings'",
+    "Properties": {
+      "MinCullObjectSize": 64.0,
+      "MinCullDistance": 2800.0,
+      "MaxCullObjectSize": 1000.0,
+      "MaxCullDistance": 40000.0,
+      "NavigationSystemConfig": {
+        "ObjectName": "NavigationSystemModuleConfig'HACK_MangMusicLevel:PersistentLevel.FortWorldSettings.NavigationSystemModuleConfig_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.6"
+      },
+      "BookmarkArray": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  {
+    "Type": "HACK_MangMusicReference_C",
+    "Name": "HACK_MangMusicReference_2",
+    "Outer": "PersistentLevel",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.HACK_MangMusicReference_C'",
+    "Template": {
+      "ObjectName": "HACK_MangMusicReference_C'Default__HACK_MangMusicReference_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.3"
+    },
+    "Properties": {
+      "DefaultSceneRoot": {
+        "ObjectName": "SceneComponent'HACK_MangMusicLevel:PersistentLevel.HACK_MangMusicReference_2.DefaultSceneRoot'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.7"
+      },
+      "RootComponent": {
+        "ObjectName": "SceneComponent'HACK_MangMusicLevel:PersistentLevel.HACK_MangMusicReference_2.DefaultSceneRoot'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.7"
+      },
+      "BlueprintCreatedComponents": [
+        {
+          "ObjectName": "SceneComponent'HACK_MangMusicLevel:PersistentLevel.HACK_MangMusicReference_2.DefaultSceneRoot'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.7"
+        }
+      ]
+    }
+  },
+  {
+    "Type": "Level",
+    "Name": "PersistentLevel",
+    "Outer": "HACK_MangMusicLevel",
+    "Class": "UScriptClass'Level'",
+    "Properties": {
+      "Model": {
+        "ObjectName": "Model'HACK_MangMusicLevel:PersistentLevel.Model_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.5"
+      },
+      "LevelBuildDataId": "4F237226-49B04A2B-798AA2B0-F613B396",
+      "WorldSettings": {
+        "ObjectName": "FortWorldSettings'HACK_MangMusicLevel:PersistentLevel.FortWorldSettings'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.1"
+      }
+    },
+    "Actors": [
+      {
+        "ObjectName": "FortWorldSettings'HACK_MangMusicLevel:PersistentLevel.FortWorldSettings'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.1"
+      },
+      null,
+      {
+        "ObjectName": "LevelBounds'HACK_MangMusicLevel:PersistentLevel.LevelBounds_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.4"
+      },
+      {
+        "ObjectName": "HACK_MangMusicReference_C'HACK_MangMusicLevel:PersistentLevel.HACK_MangMusicReference_2'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.2"
+      }
+    ],
+    "URL": {
+      "Protocol": "unreal",
+      "Host": "",
+      "Port": 7777,
+      "Valid": true,
+      "Map": "/Game/Maps/Frontend",
+      "Op": [],
+      "Portal": ""
+    },
+    "Model": {
+      "ObjectName": "Model'HACK_MangMusicLevel:PersistentLevel.Model_0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.5"
+    },
+    "ModelComponents": [],
+    "LevelScriptActor": null,
+    "NavListStart": null,
+    "NavListEnd": null,
+    "PrecomputedVisibilityHandler": {
+      "PrecomputedVisibilityCellBucketOriginXY": {
+        "X": 0.0,
+        "Y": 0.0
+      },
+      "PrecomputedVisibilityCellSizeXY": 0.0,
+      "PrecomputedVisibilityCellSizeZ": 0.0,
+      "PrecomputedVisibilityCellBucketSizeXY": 0,
+      "PrecomputedVisibilityNumCellBuckets": 0,
+      "PrecomputedVisibilityCellBuckets": []
+    },
+    "PrecomputedVolumeDistanceField": {
+      "VolumeMaxDistance": 0.0,
+      "VolumeBox": {
+        "Min": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "Max": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "IsValid": 0
+      },
+      "VolumeSizeX": 0,
+      "VolumeSizeY": 0,
+      "VolumeSizeZ": 0,
+      "Data": []
+    }
+  },
+  {
+    "Type": "LevelBounds",
+    "Name": "LevelBounds_0",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'LevelBounds'",
+    "Properties": {
+      "BoxComponent": {
+        "ObjectName": "BoxComponent'HACK_MangMusicLevel:PersistentLevel.LevelBounds_0.BoxComponent0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.0"
+      },
+      "RootComponent": {
+        "ObjectName": "BoxComponent'HACK_MangMusicLevel:PersistentLevel.LevelBounds_0.BoxComponent0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.0"
+      }
+    }
+  },
+  {
+    "Type": "Model",
+    "Name": "Model_0",
+    "Outer": "PersistentLevel",
+    "Class": "UScriptClass'Model'",
+    "Bounds": {
+      "Origin": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "BoxExtent": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0
+      },
+      "SphereRadius": 0.0
+    },
+    "Vectors": [],
+    "Points": [],
+    "Nodes": [],
+    "Surfs": [],
+    "NumSharedSides": 4,
+    "VertexBuffer": {
+      "Vertices": []
+    },
+    "LightingGuid": "355ACDAE-4E057CA3-A8852FA8-C636B540",
+    "LightmassSettings": []
+  },
+  {
+    "Type": "NavigationSystemModuleConfig",
+    "Name": "NavigationSystemModuleConfig_0",
+    "Outer": "FortWorldSettings",
+    "Class": "UScriptClass'NavigationSystemModuleConfig'",
+    "Properties": {
+      "bAutoSpawnMissingNavData": true,
+      "NavigationSystemClass": {
+        "AssetPathName": "/Script/FortniteGame.FortNavSystem",
+        "SubPathString": ""
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot",
+    "Outer": "HACK_MangMusicReference_2",
+    "Class": "UScriptClass'SceneComponent'",
+    "Template": {
+      "ObjectName": "SceneComponent'HACK_MangMusicReference_C:DefaultSceneRoot_GEN_VARIABLE'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicReference.4"
+    },
+    "Properties": {
+      "bNetAddressable": true,
+      "CreationMethod": "EComponentCreationMethod::SimpleConstructionScript"
+    }
+  },
+  {
+    "Type": "World",
+    "Name": "HACK_MangMusicLevel",
+    "Class": "UScriptClass'World'",
+    "Properties": {
+      "DefaultPhysicsVolume": null
+    },
+    "PersistentLevel": {
+      "ObjectName": "Level'HACK_MangMusicLevel:PersistentLevel'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/HACK_MangMusicLevel.3"
+    },
+    "ExtraReferencedObjects": [],
+    "StreamingLevels": []
+  }
+]

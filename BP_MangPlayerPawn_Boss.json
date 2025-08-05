@@ -1,0 +1,382 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Super": {
+      "ObjectName": "BlueprintGeneratedClass'BP_MangPlayerPawn_Parent_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.24"
+    },
+    "Properties": {
+      "bHasCookedComponentInstancingData": true,
+      "SimpleConstructionScript": {
+        "ObjectName": "SimpleConstructionScript'BP_MangPlayerPawn_Boss_C:SimpleConstructionScript_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.16"
+      },
+      "InheritableComponentHandler": {
+        "ObjectName": "InheritableComponentHandler'BP_MangPlayerPawn_Boss_C:InheritableComponentHandler'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.7"
+      }
+    },
+    "SuperStruct": {
+      "ObjectName": "BlueprintGeneratedClass'BP_MangPlayerPawn_Parent_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.24"
+    },
+    "ClassWithin": null
+  },
+  {
+    "Type": "BP_MangPlayerPawn_Boss_C",
+    "Name": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "BlueprintGeneratedClass'FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.BP_MangPlayerPawn_Boss_C'",
+    "Template": {
+      "ObjectName": "BP_MangPlayerPawn_Parent_C'Default__BP_MangPlayerPawn_Parent_C'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.25"
+    },
+    "Properties": {
+      "InAirAudioComp": {
+        "ObjectName": "AudioComponent'Default__BP_MangPlayerPawn_Boss_C:InAirAudioComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.3"
+      },
+      "PSC_PlayerWalkLand": {
+        "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Boss_C:PlayerWalkLandFX'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.13"
+      },
+      "PSC_PlayerRunLand": {
+        "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Boss_C:PlayerRunLandFX'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.11"
+      },
+      "PSC_PlayerSlideLand": {
+        "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Boss_C:PlayerSlideLandFX'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.12"
+      },
+      "PSC_HitDamage": {
+        "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Boss_C:HitDamageFX'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.8"
+      },
+      "PSC_PlayerInWater": {
+        "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Boss_C:PlayerInWaterFX'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.9"
+      },
+      "PSC_PlayerInWaterSurfaceSwimming": {
+        "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Boss_C:PlayerInWaterSurfaceSwimmingFX'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.10"
+      },
+      "PawnStatHandle": {
+        "DataTable": {
+          "ObjectName": "DataTable'AI_CharacterAttributes'",
+          "ObjectPath": "FortniteGame/Content/Athena/AI/DataTables/AI_CharacterAttributes.0"
+        },
+        "RowName": "Mang_Boss"
+      },
+      "FootstepBank": {
+        "ObjectName": "FortFootstepAudioBank'FootstepSoundBank_MANG_Boss'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/FootstepSoundBank_MANG_Boss.0"
+      },
+      "VocalChords": [
+        {
+          "FeedbackAudioComponent": {
+            "ObjectName": "AudioComponent'Default__BP_MangPlayerPawn_Boss_C:FeedbackAudioComp0'",
+            "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.2"
+          },
+          "ReplicatedSpokenLine": {
+            "Audio": null,
+            "AnimMontage": null,
+            "AnimSequence": null,
+            "Addressee": null,
+            "BroadcastFilter": "FFBF_None_Max",
+            "Delay": 0.0,
+            "bInterruptCurrentLine": false,
+            "bCanBeInterrupted": false,
+            "bCanQue": false
+          },
+          "PendingSpokenLine": {
+            "Audio": null,
+            "AnimMontage": null,
+            "AnimSequence": null,
+            "Addressee": null,
+            "BroadcastFilter": "FFBF_None_Max",
+            "Delay": 0.0,
+            "bInterruptCurrentLine": false,
+            "bCanBeInterrupted": false,
+            "bCanQue": false
+          },
+          "QueuedSpokenLine": {
+            "Audio": null,
+            "AnimMontage": null,
+            "AnimSequence": null,
+            "Addressee": null,
+            "BroadcastFilter": "FFBF_None_Max",
+            "Delay": 0.0,
+            "bInterruptCurrentLine": false,
+            "bCanBeInterrupted": false,
+            "bCanQue": false
+          },
+          "CurrentSpokenLine": {
+            "Audio": null,
+            "AnimMontage": null,
+            "AnimSequence": null,
+            "Addressee": null,
+            "BroadcastFilter": "FFBF_None_Max",
+            "Delay": 0.0,
+            "bInterruptCurrentLine": false,
+            "bCanBeInterrupted": false,
+            "bCanQue": false
+          }
+        }
+      ],
+      "GameplayTags": [
+        "Class.IsCommando",
+        "NPC.EnemyType.Pawn",
+        "Pawn.Athena.Player",
+        "Athena.AI.NoiseMaker",
+        "Pawn.Athena.NonParticipant",
+        "Pawn.Athena.NPC.Mang.Boss",
+        "Athena.Gameplay.Status.ForceDBNO",
+        "Gameplay.Status.AutoPickupDisabled",
+        "Gameplay.Damage.Environment.ExcludedFromStormSurge"
+      ],
+      "Mesh": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      },
+      "CharacterMovement": {
+        "ObjectName": "FortMovementComp_CharacterAthena'Default__BP_MangPlayerPawn_Boss_C:CharMoveComp'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.5"
+      },
+      "CapsuleComponent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      },
+      "AIControllerClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_MangPlayerController_Boss_C'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerController_Boss.0"
+      },
+      "RootComponent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      }
+    }
+  },
+  {
+    "Type": "AudioComponent",
+    "Name": "FeedbackAudioComp0",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'AudioComponent'",
+    "Template": {
+      "ObjectName": "AudioComponent'Default__BP_MangPlayerPawn_Parent_C:FeedbackAudioComp0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.27"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      }
+    }
+  },
+  {
+    "Type": "AudioComponent",
+    "Name": "InAirAudioComp",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'AudioComponent'",
+    "Template": {
+      "ObjectName": "AudioComponent'Default__BP_MangPlayerPawn_Parent_C:InAirAudioComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.28"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      }
+    }
+  },
+  {
+    "Type": "CapsuleComponent",
+    "Name": "CollisionCylinder",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'CapsuleComponent'",
+    "Template": {
+      "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Parent_C:CollisionCylinder'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.30"
+    }
+  },
+  {
+    "Type": "FortMovementComp_CharacterAthena",
+    "Name": "CharMoveComp",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'FortMovementComp_CharacterAthena'",
+    "Template": {
+      "ObjectName": "FortMovementComp_CharacterAthena'Default__BP_MangPlayerPawn_Parent_C:CharMoveComp'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.32"
+    }
+  },
+  {
+    "Type": "FortPooledSkelMeshComponent",
+    "Name": "CharacterMesh0",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'FortPooledSkelMeshComponent'",
+    "Template": {
+      "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Parent_C:CharacterMesh0'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.33"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      }
+    }
+  },
+  {
+    "Type": "InheritableComponentHandler",
+    "Name": "InheritableComponentHandler",
+    "Outer": "BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'InheritableComponentHandler'"
+  },
+  {
+    "Type": "ParticleSystemComponent",
+    "Name": "HitDamageFX",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'ParticleSystemComponent'",
+    "Template": {
+      "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Parent_C:HitDamageFX'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.35"
+    },
+    "Properties": {
+      "AutoAttachParent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      },
+      "AttachParent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      }
+    }
+  },
+  {
+    "Type": "ParticleSystemComponent",
+    "Name": "PlayerInWaterFX",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'ParticleSystemComponent'",
+    "Template": {
+      "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Parent_C:PlayerInWaterFX'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.36"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      }
+    }
+  },
+  {
+    "Type": "ParticleSystemComponent",
+    "Name": "PlayerInWaterSurfaceSwimmingFX",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'ParticleSystemComponent'",
+    "Template": {
+      "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Parent_C:PlayerInWaterSurfaceSwimmingFX'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.37"
+    },
+    "Properties": {
+      "AttachParent": {
+        "ObjectName": "CapsuleComponent'Default__BP_MangPlayerPawn_Boss_C:CollisionCylinder'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.4"
+      }
+    }
+  },
+  {
+    "Type": "ParticleSystemComponent",
+    "Name": "PlayerRunLandFX",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'ParticleSystemComponent'",
+    "Template": {
+      "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Parent_C:PlayerRunLandFX'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.38"
+    },
+    "Properties": {
+      "AutoAttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      },
+      "AttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      }
+    }
+  },
+  {
+    "Type": "ParticleSystemComponent",
+    "Name": "PlayerSlideLandFX",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'ParticleSystemComponent'",
+    "Template": {
+      "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Parent_C:PlayerSlideLandFX'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.39"
+    },
+    "Properties": {
+      "AutoAttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      },
+      "AttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      }
+    }
+  },
+  {
+    "Type": "ParticleSystemComponent",
+    "Name": "PlayerWalkLandFX",
+    "Outer": "Default__BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'ParticleSystemComponent'",
+    "Template": {
+      "ObjectName": "ParticleSystemComponent'Default__BP_MangPlayerPawn_Parent_C:PlayerWalkLandFX'",
+      "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Parent.40"
+    },
+    "Properties": {
+      "AutoAttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      },
+      "AttachParent": {
+        "ObjectName": "FortPooledSkelMeshComponent'Default__BP_MangPlayerPawn_Boss_C:CharacterMesh0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.6"
+      }
+    }
+  },
+  {
+    "Type": "SceneComponent",
+    "Name": "DefaultSceneRoot_GEN_VARIABLE",
+    "Outer": "BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'SceneComponent'"
+  },
+  {
+    "Type": "SCS_Node",
+    "Name": "SCS_Node_0",
+    "Outer": "SimpleConstructionScript_0",
+    "Class": "UScriptClass'SCS_Node'",
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'SceneComponent'",
+        "ObjectPath": "/Script/Engine"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "SceneComponent'BP_MangPlayerPawn_Boss_C:DefaultSceneRoot_GEN_VARIABLE'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.14"
+      },
+      "VariableGuid": "55216B46-497221F4-5C7BC497-4038F9AF",
+      "InternalVariableName": "DefaultSceneRoot"
+    }
+  },
+  {
+    "Type": "SimpleConstructionScript",
+    "Name": "SimpleConstructionScript_0",
+    "Outer": "BP_MangPlayerPawn_Boss_C",
+    "Class": "UScriptClass'SimpleConstructionScript'",
+    "Properties": {
+      "DefaultSceneRootNode": {
+        "ObjectName": "SCS_Node'BP_MangPlayerPawn_Boss_C:SimpleConstructionScript_0.SCS_Node_0'",
+        "ObjectPath": "FortniteGame/Content/Athena/AI/MANG/BP_MangPlayerPawn_Boss.15"
+      }
+    }
+  }
+]

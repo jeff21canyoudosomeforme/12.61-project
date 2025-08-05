@@ -1,0 +1,99 @@
+[
+  {
+    "Type": "UserDefinedEnum",
+    "Name": "Enum_MANG_Types",
+    "Class": "UScriptClass'UserDefinedEnum'",
+    "Properties": {
+      "DisplayNameMap": [
+        {
+          "Key": "NewEnumerator0",
+          "Value": {
+            "CultureInvariantString": "Henchman Pistol"
+          }
+        },
+        {
+          "Key": "NewEnumerator1",
+          "Value": {
+            "CultureInvariantString": "Henchman Assault"
+          }
+        },
+        {
+          "Key": "NewEnumerator2",
+          "Value": {
+            "CultureInvariantString": "Henchman SMG"
+          }
+        },
+        {
+          "Key": "NewEnumerator3",
+          "Value": {
+            "CultureInvariantString": "Henchman Sniper"
+          }
+        },
+        {
+          "Key": "NewEnumerator4",
+          "Value": {
+            "CultureInvariantString": "Henchman Minigun"
+          }
+        },
+        {
+          "Key": "NewEnumerator5",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI Agency Midas"
+          }
+        },
+        {
+          "Key": "NewEnumerator6",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI MountainBase HeadOfSecurity"
+          }
+        },
+        {
+          "Key": "NewEnumerator7",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI OilRig TnTina"
+          }
+        },
+        {
+          "Key": "NewEnumerator8",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI SJI AdventureGirl"
+          }
+        },
+        {
+          "Key": "NewEnumerator9",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI Yacht Meowscles"
+          }
+        },
+        {
+          "Key": "NewEnumerator11",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI HDP"
+          }
+        },
+        {
+          "Key": "NewEnumerator12",
+          "Value": {
+            "CultureInvariantString": "Henchman Boss POI HMW"
+          }
+        }
+      ]
+    },
+    "Names": {
+      "Enum_MANG_Types::NewEnumerator0": 0,
+      "Enum_MANG_Types::NewEnumerator1": 1,
+      "Enum_MANG_Types::NewEnumerator2": 2,
+      "Enum_MANG_Types::NewEnumerator3": 3,
+      "Enum_MANG_Types::NewEnumerator4": 4,
+      "Enum_MANG_Types::NewEnumerator5": 5,
+      "Enum_MANG_Types::NewEnumerator6": 6,
+      "Enum_MANG_Types::NewEnumerator7": 7,
+      "Enum_MANG_Types::NewEnumerator8": 8,
+      "Enum_MANG_Types::NewEnumerator9": 9,
+      "Enum_MANG_Types::NewEnumerator11": 10,
+      "Enum_MANG_Types::NewEnumerator12": 11,
+      "Enum_MANG_Types::Enum_MANG_MAX": 12
+    },
+    "CppForm": "Namespaced"
+  }
+]

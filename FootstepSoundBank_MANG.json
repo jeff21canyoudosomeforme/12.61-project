@@ -1,0 +1,673 @@
+[
+  {
+    "Type": "FortFootstepAudioBank",
+    "Name": "FootstepSoundBank_MANG",
+    "Class": "UScriptClass'FortFootstepAudioBank'",
+    "Properties": {
+      "PhysicalSurfaceMappings[3]": "EFortFootstepSurfaceType::Metal",
+      "PhysicalSurfaceMappings[8]": "EFortFootstepSurfaceType::Water",
+      "PhysicalSurfaceMappings[23]": "EFortFootstepSurfaceType::Snow",
+      "PhysicalSurfaceMappings[24]": "EFortFootstepSurfaceType::Ice",
+      "PhysicalSurfaceMappings[25]": "EFortFootstepSurfaceType::Lava",
+      "TeammateVolumeMultiplier": 0.04,
+      "MaxFootstepDistance": 3584.0,
+      "VerticalPitchMaxBelow": 0.7,
+      "VerticalPitchMaxAbove": 1.3,
+      "SurfaceData1P": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Hard_Cue.0"
+        }
+      },
+      "SurfaceData1P[1]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Wood_Crouch_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Soldier_Wood_Crouch_Footstep_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Wood_Crouch_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Soldier_Wood_Crouch_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Wood_Walk_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Soldier_Wood_Walk_Footstep_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Wood_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Soldier_Wood_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Athena_Character_Jump_Wood_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Character_Jump_Wood_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Wood_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Soldier_Wood_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Wood_LandHard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Wood/Athena_Soldier_Wood_LandHard_Cue.0"
+        }
+      },
+      "SurfaceData1P[2]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Stone_Crouch_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Soldier_Stone_Crouch_Footstep_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Stone_Crouch_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Soldier_Stone_Crouch_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Stone_Walk_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Soldier_Stone_Walk_Footstep_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Stone_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Soldier_Stone_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Athena_Character_Jump_Stone_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Character_Jump_Stone_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Stone_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Soldier_Stone_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Stone_LandHard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Stone/Athena_Soldier_Stone_LandHard_Cue.0"
+        }
+      },
+      "SurfaceData1P[3]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Metal_Crouch_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Soldier_Metal_Crouch_Footstep_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Metal_Crouch_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Soldier_Metal_Crouch_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Metal_Walk_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Soldier_Metal_Walk_Footstep_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Metal_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Soldier_Metal_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Athena_Character_Jump_Metal_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Character_Jump_Metal_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Metal_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Soldier_Metal_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Metal_LandHard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Metal/Athena_Soldier_Metal_LandHard_Cue.0"
+        }
+      },
+      "SurfaceData1P[4]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Character_Crouch_Footstep_Water_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Water/Athena_Character_Crouch_Footstep_Water_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Character_Crouch_Sprint_Footstep_Water_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Water/Athena_Character_Crouch_Sprint_Footstep_Water_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Character_Walk_Footstep_Water_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Water/Athena_Character_Walk_Footstep_Water_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Character_Sprint_Footstep_Water_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Water/Athena_Character_Sprint_Footstep_Water_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Water_Player_Swim_1P_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Water/Interaction/Water_Player_Swim_1P_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Character_Land_Water_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Water/Athena_Character_Land_Water_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Character_LandHard_Water_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Water/Athena_Character_LandHard_Water_Cue.0"
+        }
+      },
+      "SurfaceData1P[5]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Crouch_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Snow/Athena_Soldier_Snow_Crouch_Footstep_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Crouch_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Snow/Athena_Soldier_Snow_Crouch_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Walk_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Snow/Athena_Soldier_Snow_Walk_Footstep_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Snow/Athena_Soldier_Snow_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Athena_Character_Jump_Dirt_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Dirt/Athena_Character_Jump_Dirt_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Snow/Athena_Soldier_Snow_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_LandHard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Snow/Athena_Soldier_Snow_LandHard_Cue.0"
+        }
+      },
+      "SurfaceData1P[6]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Crouch_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Ice/Athena_Soldier_Ice_Crouch_Footstep_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Crouch_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Ice/Athena_Soldier_Ice_Crouch_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Walk_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Ice/Athena_Soldier_Ice_Walk_Footstep_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Sprint_Footstep_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Ice/Athena_Soldier_Ice_Sprint_Footstep_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Ice/Athena_Soldier_Ice_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_LandHard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/1P/Ice/Athena_Soldier_Ice_LandHard_Cue.0"
+        }
+      },
+      "SurfaceData1P[8]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Hard_Cue.0"
+        }
+      },
+      "SurfaceData3P": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Hard_Cue.0"
+        }
+      },
+      "SurfaceData3P[1]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Wood_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_Wood_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Wood_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_Wood_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Wood_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_Wood_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Wood_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_Wood_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Wood_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_Wood_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_HV_Wood_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_HV_Wood_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_HV_Wood_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Wood/FS_Henchman_HV_Wood_Land_Hard_Cue.0"
+        }
+      },
+      "SurfaceData3P[2]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_Stone_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Stone/FS_Henchman_Stone_Land_Hard_Cue.0"
+        }
+      },
+      "SurfaceData3P[3]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_Metal_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Metal/FS_Henchman_Metal_Land_Hard_Cue.0"
+        }
+      },
+      "SurfaceData3P[4]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Character_Crouch_Footstep_Water_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Water/Athena_Character_Crouch_Footstep_Water_3P_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Character_Crouch_Sprint_Footstep_Water_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Water/Athena_Character_Crouch_Sprint_Footstep_Water_3P_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Character_Walk_Footstep_Water_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Water/Athena_Character_Walk_Footstep_Water_3P_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Character_Sprint_Footstep_Water_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Water/Athena_Character_Sprint_Footstep_Water_3P_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Water_Player_Swim_3P_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Water/Interaction/Water_Player_Swim_3P_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Character_Land_Water_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Water/Athena_Character_Land_Water_3P_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Character_LandHard_Water_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Water/Athena_Character_LandHard_Water_3P_Cue.0"
+        }
+      },
+      "SurfaceData3P[5]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Crouch_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Snow/Athena_Soldier_Snow_Crouch_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Crouch_Sprint_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Snow/Athena_Soldier_Snow_Crouch_Sprint_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Walk_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Snow/Athena_Soldier_Snow_Walk_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Sprint_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Snow/Athena_Soldier_Snow_Sprint_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'Athena_Character_Jump_Dirt_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/Athena_Character_Jump_Dirt_3P_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_Land_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Snow/Athena_Soldier_Snow_Land_3P_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Snow_LandHard_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Snow/Athena_Soldier_Snow_LandHard_3P_Cue.0"
+        }
+      },
+      "SurfaceData3P[6]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Crouch_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Ice/Athena_Soldier_Ice_Crouch_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Crouch_Sprint_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Ice/Athena_Soldier_Ice_Crouch_Sprint_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Walk_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Ice/Athena_Soldier_Ice_Walk_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Sprint_Footstep_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Ice/Athena_Soldier_Ice_Sprint_Footstep_3P_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_Land_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Ice/Athena_Soldier_Ice_Land_3P_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'Athena_Soldier_Ice_LandHard_3P_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Ice/Athena_Soldier_Ice_LandHard_3P_Cue.0"
+        }
+      },
+      "SurfaceData3P[8]": {
+        "SoundAssets": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Cue.0"
+        },
+        "SoundAssets[1]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Crouch_Sprint_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Crouch_Sprint_Cue.0"
+        },
+        "SoundAssets[2]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Walk_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Walk_Cue.0"
+        },
+        "SoundAssets[3]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Run_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Run_Cue.0"
+        },
+        "SoundAssets[4]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Jump_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Jump_Cue.0"
+        },
+        "SoundAssets[5]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Cue.0"
+        },
+        "SoundAssets[6]": {
+          "ObjectName": "SoundCue'FS_Henchman_Dirt_Land_Hard_Cue'",
+          "ObjectPath": "FortniteGame/Content/Athena/Sounds/Character/Footsteps/3P/Dirt/FS_Henchman_Dirt_Land_Hard_Cue.0"
+        }
+      },
+      "AttenuationData1P": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_1P_Crouch_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_1P_Crouch_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData1P[1]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_1P_Sprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_1P_Sprint_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData1P[2]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_1P_Walk_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_1P_Walk_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData1P[3]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_1P_Sprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_1P_Sprint_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData1P[4]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData1P[5]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData1P[6]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Crouch_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Crouch_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_Crouch_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_Crouch_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_Crouch_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_Crouch_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_Crouch_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_Crouch_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P[1]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_CrouchSprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_CrouchSprint_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_CrouchSprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_CrouchSprint_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_CrouchSprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_CrouchSprint_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_CrouchSprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_CrouchSprint_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P[2]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Walk_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Walk_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_Walk_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_Walk_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_Walk_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_Walk_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_Walk_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_Walk_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P[3]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Sprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Sprint_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_Sprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_Sprint_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_Above_Sprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_Above_Sprint_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_Sprint_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Footsteps_3P_AboveOrBelowAndVisible_Sprint_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P[4]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Jump_3P_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Jump_3P_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Jump_3P_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Jump_3P_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Jump_3P_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Jump_3P_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Jump_3P_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Jump_3P_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P[5]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_Above_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_Above_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_Above_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_Above_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_AboveOrBelowAndVisible_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_AboveOrBelowAndVisible_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "AttenuationData3P[6]": {
+        "SoundAttenuation": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_Athena_Att.0"
+        },
+        "SoundAttenuationAbove": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_Above_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_Above_Athena_Att.0"
+        },
+        "SoundAttenuationBelow": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_Above_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_Above_Athena_Att.0"
+        },
+        "SoundAttenuationAboveOrBelowAndVisible": {
+          "ObjectName": "SoundAttenuation'Fort_Player_Land_3P_AboveOrBelowAndVisible_Athena_Att'",
+          "ObjectPath": "FortniteGame/Content/Sounds/Attenuation/Fort_Player_Land_3P_AboveOrBelowAndVisible_Athena_Att.0"
+        },
+        "VolumeMultiplier": 1.0
+      },
+      "VersionNumber": 1
+    }
+  }
+]
